@@ -1,4 +1,3 @@
-
 ## Public
 ### Data
 **Loader.path**   (_default: ""_)  
@@ -18,3 +17,8 @@ The max filter to apply to tileset images when they are loaded.  Can be set to _
 Loads a tiled [[map]] from _filename_ and returns it. The _filename_ is prefixed with _Loader.path_.
 
 ##Private
+
+***
+### See Also
+[[Map]]
+[[Home]]
