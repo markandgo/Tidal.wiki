@@ -1,6 +1,8 @@
 ##Public
 ###Data
 **Object.layer** (_default: nil_)    
+The [[ObjectLayer]] that this layer belongs to.
+
 **Object.name**  (_default: ""_)   
 **Object.type**  (_default: ""_)   
 **Object.x**  (_default: 0_)   
