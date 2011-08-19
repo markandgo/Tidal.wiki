@@ -15,7 +15,7 @@
 ###Functions
 **Object:updateDrawInfo** ()    
 **Object:move** (_x, y_)  
-**Object:moveTo** (x, y_)  
+**Object:moveTo** (_x, y_)  
 **Object:resize** (_w, h_)  
 
 ***
