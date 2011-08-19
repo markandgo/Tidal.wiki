@@ -18,3 +18,14 @@
 
 ###Functions
 **Map:updateTiles** ()  
+**Map:newTileSet** (_img, name, tilew, tileh, width, height, firstgid, space, marg, tprop_)  
+**Map:newTileLayer** (_name, opacity, prop, draw_)  
+**Map:newObjectLayer** (_name, color, opacity, prop, draw_)  
+**Map:forceRedraw** ()  
+**Map:draw** ()  
+**Map:drawPosition** (_item_)  
+**Map:fromIso** (_x, y_)
+**Map:toIso** (_x, y_)
+**Map:setDrawRange** (_x, y, w, h_)  
+**Map:getDrawRange** ()  
+**Map:autoDrawRange* (_tx, ty, scale, pad_)  
