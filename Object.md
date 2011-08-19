@@ -1,22 +1,22 @@
 ##Public
 ###Data
 **Object.layer** (_default: nil_)    
-**Object.name**  
-**Object.type**  
-**Object.x**  
-**Object.y**  
-**Object.width**  
-**Object.height**  
-**Object.gid**  
-**Object.properties**  
-**Object.draw**  
-**Object.drawInfo**  
+**Object.name**  (_default: ""_)   
+**Object.type**  (_default: ""_)   
+**Object.x**  (_default: 0_)   
+**Object.y**  (_default: 0_)   
+**Object.width**  (_default: 0_)   
+**Object.height**  (_default: 0_)   
+**Object.gid**  (_default: nil_)   
+**Object.properties**  (_default: {}_)   
+**Object.draw**  (_default: nil_)   
+**Object.drawInfo**  (_default: drawInfo_)   
 
 ###Functions
 **Object:updateDrawInfo** ()    
-**Object:move** ()  
-**Object:moveTo** ()  
-**Object:resize** ()  
+**Object:move** (_x, y_)  
+**Object:moveTo** (x, y_)  
+**Object:resize** (_w, h_)  
 
 ***
 ###See Also
