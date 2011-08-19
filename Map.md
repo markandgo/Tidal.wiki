@@ -1,17 +1,17 @@
 ##Public
 ###Data
 **name** (_default: ""_)    
-**width**  
-**height**  
-**tileWidth**  
-**tileHeight**
-**orientation**
-**properties**
-**useSpriteBatch**
-**tileLayers**
-**objectLayers**
-**tilesets**
-**tiles**
-**drawList**
-**drawRange**
-**drawObjects**
+**width**  (_default: _)  
+**height**  (_default: _)  
+**tileWidth**  (_default: _)  
+**tileHeight** (_default: _)  
+**orientation** (_default: _)  
+**properties** (_default: _)  
+**useSpriteBatch** (_default: _)  
+**tileLayers** (_default: _)  
+**objectLayers** (_default: _)  
+**tilesets** (_default: _)  
+**tiles** (_default: _)  
+**drawList** (_default: _)  
+**drawRange** (_default: _)  
+**drawObjects** (_default: _)  
