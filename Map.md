@@ -17,7 +17,7 @@
 **Map.drawObjects** (_default: {}_)  
 
 ###Functions
-**Map:new** (_name, width, height, tileWidth, tileHeight, orientation, properties_)
+**Map:new** (_name, width, height, tileWidth, tileHeight, orientation, properties_)  
 **Map:updateTiles** ()  
 **Map:newTileSet** (_img, name, tilew, tileh, width, height, firstgid, space, marg, tprop_)  
 **Map:newTileLayer** (_name, opacity, prop, draw_)  
@@ -42,3 +42,13 @@
 **Map._previousUseSpriteBatch** (_default: false_)  
 
 ###Functions
+**Map._updateTileRange** ()  
+
+***
+###See Also
+[[Loader]]
+[[Tile]]
+[[TileSet]]  
+[[TileLayer]]
+[[ObjectLayer]]
+[[Home]]
