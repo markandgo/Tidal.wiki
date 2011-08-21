@@ -25,16 +25,16 @@ The properties of the map set in Tiled.
 If true then all tile layers will be rendered with sprite batches.
  
 **Map.tileLayers** (_default: {}_)  
-The [[TileLayers] in the map indexed by name.
+The [TileLayers](TileLayer) in the map indexed by name.
 
 **Map.objectLayers** (_default: {}_)  
-The [[ObjectLayers]] in the map index by name.
+The [ObjectLayers](ObjectLayer) in the map index by name.
 
 **Map.tilesets** (_default: {}_)  
-The [[TileSets] in the map indexed by filename.
+The [TileSets](TileSet) in the map indexed by filename.
 
 **Map.tiles** (_default: {}_)  
-The [[Tiles]] in the map indexed by id.
+The [Tiles](Tile) in the map indexed by id.
 
 **Map.drawList** (_default: {}_)  
 A list of things the map draws when Map.draw() is called. By default this is just the object and tile layers. 
