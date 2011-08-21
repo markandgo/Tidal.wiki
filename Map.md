@@ -1,18 +1,44 @@
 ##Public
 ###Data
 **Map.name** (_default: ""_)    
+The name of the map.
+
 **Map.width**  (_default: 0_)  
+The width of the map in tiles.
+
 **Map.height**  (_default: 0_)  
+The height of the map in tiles.
+
 **Map.tileWidth**  (_default: 0_)  
+The uniform width of tiles in pixels
+
 **Map.tileHeight** (_default: 0_)  
+The uniform height of tiles in pixels.
+
 **Map.orientation** (_default: "orthogonal"_)  
+The orientation of the map. Can either be "orthogonal" or "isometric".
+
 **Map.properties** (_default: {}_)  
-**Map.useSpriteBatch** (_default: false_)  
+The properties of the map set in Tiled.
+
+**Map.useSpriteBatch** (_default: false_) 
+If true then all tile layers will be rendered with sprite batches.
+ 
 **Map.tileLayers** (_default: {}_)  
+The [[TileLayers] in the map indexed by name.
+
 **Map.objectLayers** (_default: {}_)  
+The [[ObjectLayers]] in the map index by name.
+
 **Map.tilesets** (_default: {}_)  
+The [[TileSets] in the map indexed by filename.
+
 **Map.tiles** (_default: {}_)  
+The [[Tiles]] in the map indexed by id.
+
 **Map.drawList** (_default: {}_)  
+A list of things the map draws when Map.draw() is called. By default this is just the object and tile layers. 
+
 **Map.drawRange** (_default: {}_)  
 **Map.drawObjects** (_default: {}_)  
 
