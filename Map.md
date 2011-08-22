@@ -51,7 +51,7 @@ The draw range of the map in pixels. Structured as {X, Y, Width, Height}. Use th
 Creates a new map and returns it.
 
 **Map:updateTiles** ()  
-This will cut the [[Tiles]] out of [[TileSets]] and add them to Map. This needs to be called when a TileSet changes or is added.
+This will cut the [Tiles](Tile) out of [TileSets](TileSets) and add them to Map. This needs to be called when a TileSet changes or is added.
 
 **Map:newTileSet** (_img, name, tilew, tileh, width, height, firstgid, space, marg, tprop_)  
 Creates a new [[TileSet]] and adds it to the map.
