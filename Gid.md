@@ -6,4 +6,4 @@ An example:
 
 A tile's gid is determined by what position it is inside of a [TileSet's](TileSet) image plus the value of TileSet's firstgid. The tile at the top-left corner of the image has a value of 0 and each tile going from left-to-right, top-to-bottom will increment this value. If the map only contains one TileSet then its firstgid will always be 1. Subsequent TileSets will have a firstgid the value of _the gid of last tile in the previous TileSet +1_.
 
-
+![GID EXAMPLE](http://i56.tinypic.com/2mgjz2w.png)
