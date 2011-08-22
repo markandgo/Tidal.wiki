@@ -1,4 +1,4 @@
-A map is returned after using the [[Loader]] to load a tmx file. Maps are made up of [[Tiles]], [[TileLayers]], [[TileSets]], [[Objects]], and [[ObjectLayers]].
+A map is returned after using the [[Loader]] to load a tmx file. Maps are made up of [Tiles](Tile), [TileLayers](TileLayer), [TileSets](TileSet), [Objects](Object), and [ObjectLayers](ObjectLayers).
 
 ##Public
 ###Data
@@ -39,7 +39,7 @@ The [TileSets](TileSet) in the map indexed by filename.
 The [Tiles](Tile) in the map indexed by id.
 
 **Map.drawList** (_default: {}_)  
-A list of things the map draws when Map.draw() is called. By default this is just the object and tile layers. 
+A list of things the map draws when Map.draw() is called. By default this is just the object and tile layers. This is probably what you want to alter to customize what your map draws.
 
 **Map.drawRange** (_default: {}_)  
 The draw range of the map in pixels. Structured as {X, Y, Width, Height}. Use this to limit
