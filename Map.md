@@ -40,6 +40,8 @@ The [Tiles](Tile) in the map indexed by id.
 A list of things the map draws when Map.draw() is called. By default this is just the object and tile layers. 
 
 **Map.drawRange** (_default: {}_)  
+The draw range of the map in pixels. Structured as {X, Y, Width, Height}. Use this to limit
+
 **Map.drawObjects** (_default: {}_)  
 
 ###Functions
