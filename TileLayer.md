@@ -1,0 +1,60 @@
+##Public
+###Data
+**TileLayer.name** (_default: nil_)    
+The name of the TileLayer. TileLayers are indexed by their name in the [[Map]].
+
+**TileLayer.map** (_default: nil_)    
+The [[Map]] that the TileLayer belongs to.
+
+**TileLayer.opacity** (_default: 1_)    
+The opacity of the layer. 1 = 100%. This is blended into the current alpha.
+
+**TileLayer.properties** (_default: {}_)    
+The properties of the layer set in Tiled.
+
+**TileLayer.tileData** (_default: {}_)    
+A 2d array that represents the tiles on this layer. What's stored is the tile [gids](gid). The tiles themselves are looked up in the [[Map]] when the layer is drawn.
+
+**TileLayer.useSpritebatch** (_default: nil_)    
+If true then the layer is rendered with sprite batches. If false then the layer will not use sprite batches. If nil then map.useSpriteBatch will be used. Note that using sprite batches will break the draw order when using multiple tilesets on the same layer. Using Map.drawAfterTile is also not possible. Sprite batche support is also not available on some hardware.
+
+###Functions  
+**TileLayer:new** (_map, name, opacity, prop_)
+Draws the TileLayer.
+
+**TileLayer:clearAfterTile** ()
+Clears the functions that happen after a tile has been drawn.
+
+**TileLayer:drawAfterTile** (_h, w, funct_)
+Calls the function immediately after a tile has been drawn. Two parameters are passed to it, which is the drawing x and y location of the tile.
+
+**TileLayer:draw**()
+Draws the TileLayer.
+
+##Private
+###Data
+**TileLayer._batches** (_default: {}_)  
+Stores sprite batches for each [[TileSet]].
+
+**TileLayer._flippedTiles** (_default: {}_)  
+Stores the flipped tile locations.
+
+**TileLayer._afterTileFunctions** (_default: {}_)  
+Stores functions passed by TileLayer.drawAfterTile.
+
+**TileLayer._afterTileFunctions** (_default: {}_)  
+Stores the indexes used in TileLayer._afterTileFunctions.
+
+**TileLayer._previousUseSpriteBatch** (_default: false_)  
+The previous value of TileLayer.useSpriteBatch. This is used to detect any changes to the value. If there are any changes then sprite batches are redrawn.
+
+###Functions
+**TileLayer._populate** (_t_)  
+Creates the tileData from a table containing each tile id in sequential order from left-to-right, top-to-bottom.
+
+***
+###See Also
+[[Tile]]  
+[[TileSet]]  
+[[Map]]  
+[[Home]]
