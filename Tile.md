@@ -1,3 +1,4 @@
+The Tile class holds the data necessary to draw a single tile. 
 
 ## Public
 ### Data
