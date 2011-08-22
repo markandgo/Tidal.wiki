@@ -1,4 +1,4 @@
-The Loader class does pretty much what you think it would do. It loads a Tiled map file and returns a [[map]] object. Unlike all the other classes you do not need to create an instance of it with .new(). So it's not really a class. It does have some settings you might want to change but otherwise using it is very straightforward. 
+The Loader class does pretty much what you think it would do. It loads a Tiled map file and returns a [[Map]] object. Unlike all the other classes you do not need to create an instance of it with .new(). So it's not really a class. It does have some settings you might want to change but otherwise using it is very straightforward. 
 
 
 ## Public
@@ -30,22 +30,22 @@ Checks to see if the passed table is in a recognized XML format.
 **Loader._checkName**(_t, str_)   
 This is used to eliminate naming conflicts. If _str_ is found in the table _t_ then _str_ is renamed until there is no longer a conflict.
 
-**Loader._processProperties**(_t_)
+**Loader._processProperties**(_t_)  
 Processes properties that are set in Tiled and puts them into a table. It automatically converts values into numbers when possible.
 
-**Loader._processMap**(_name, t_)
+**Loader._processMap**(_name, t_)  
 Processes and returns a [[Map]] from an XML table.
 
-**Loader._processTileSet**(_t, map_)
+**Loader._processTileSet**(_t, map_)  
 Processes and returns a [[TileSet]] from an XML table.
 
-**Loader._processTileLayer**(_t, map_)
+**Loader._processTileLayer**(_t, map_)  
 Processes and returns a [[TileLayer]] from an XML table.
 
-**Loader._processTileLayerData**(_t_)
+**Loader._processTileLayerData**(_t_)  
 Processes and returns the (TileLayer.tileData)[TileLayer] portion of a TileLayer from an XML table.
 
-**Loader._processObjectLayer**(_t_)
+**Loader._processObjectLayer**(_t_)  
 Processes and returns an [[Objectlayer]] from an XML table.
 
 ***
