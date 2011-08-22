@@ -1,0 +1,45 @@
+##Public
+###Data
+**TileSet.image** (_default: nil_)    
+The [Image](http://love2d.org/wiki/Image) of the TileSet.
+
+**TileSet.name** (_default: nil_)   
+The name of the TileSet. TileSets are indexed by name in the [[Map]].
+
+**TileSet.tileWidth** (_default: nil_)    
+The width of tiles contained in the TileSet.
+
+**TileSet.tileHeight** (_default: nil_)    
+The height of the tiles contained in the TileSet.
+
+**TileSet.width** (_default: nil_)    
+The width of the TileSet [Image](http://love2d.org/wiki/Image) in pixels.
+
+**TileSet.height** (_default: nil_)    
+The height of the TileSet [Image](http://love2d.org/wiki/Image) in pixels.
+
+**TileSet.spacing** (_default: 0_)    
+The spacing in pixels between each tile.
+
+**TileSet.margin** (_default: 0_)    
+The margin in pixels surrounding the entire tile set.
+
+**TileSet.tileProperties** (_default: {}_)  
+Properties of contained tiles indexed by the tile's gid
+
+###Functions
+**TileSet.tilesWide**()  
+Returns how many tiles wide the tileset would be given the current settings.
+
+**TileSet.tilesHigh**()  
+Returns how many tiles high the tileset would be given the current settings.
+
+**TileSet.getTiles**()  
+Produces tiles from the settings and returns them in a table indexed by their id. These are cut out left-to-right, top-to-bottom. This is used mainly internally.
+
+***
+###See Also
+[[Tile]]
+[[TileLayer]]
+[[Map]]
+[[Home]]
