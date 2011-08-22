@@ -39,7 +39,7 @@ Produces tiles from the settings and returns them in a table indexed by their id
 
 ***
 ###See Also
-[[Tile]]
-[[TileLayer]]
-[[Map]]
+[[Tile]]  
+[[TileLayer]]  
+[[Map]]  
 [[Home]]
