@@ -1,7 +1,7 @@
 The gid (group identifier) of a [[Tile]] is what makes it unique among other tiles. If you know a tile's gid you can retrieve it from a map using the table [Map.tiles](Map).
 
 An example:
-``` LUA
+```lua
     -- This draws tile number 5 at location (50,50).
     map.tiles[5]:draw(50,50)
 ```
