@@ -8,3 +8,9 @@ A tile's gid is determined by what position it is inside of a [TileSet's](TileSe
 
 If we have two tilesets then the second one's firstgid will be one more than the last tile's gid in the previous tileset. Like so:
 ![GID EXAMPLE](http://i56.tinypic.com/2mgjz2w.png)
+
+***
+###See Also
+[[Tile]]  
+[[TileSet]]  
+[[Home]]
