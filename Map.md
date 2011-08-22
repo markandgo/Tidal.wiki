@@ -111,6 +111,7 @@ The previous Map.useSpriteBatch value. If this changed then sprite batches will 
 
 ###Functions
 **Map._updateTileRange** ()  
+This updates the Map._tileRange, Map._previousTileRange, and Map._specialRedraw. It is called right before the map draws.
 
 ***
 ###See Also
