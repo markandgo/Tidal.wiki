@@ -28,7 +28,7 @@ Creates and returns a new image from a file or [ImageData](http://love2d.org/wik
 Checks to see if the passed table is in a recognized XML format.
 
 **Loader._checkName**(_t, str_)   
-This is used to eliminate naming conflicts. If _str_ is found in the table _t_ then _str_ is renamed until there is no longer a conflict.
+This is used to eliminate naming conflicts. If _str_ is found in the table _t_ then _str_ is renamed until there is no longer a conflict and then returned.
 
 **Loader._processProperties**(_t_)  
 Processes properties that are set in Tiled and puts them into a table. It automatically converts values into numbers when possible.
