@@ -1,3 +1,5 @@
+A map is returned after using the [[Loader]] to load a tmx file. Maps are made up of [[Tiles]], [[TileLayers]], [[TileSets]], [[Objects]], and [[ObjectLayers]].
+
 ##Public
 ###Data
 **Map.name** (_default: ""_)    
@@ -46,20 +48,43 @@ The draw range of the map in pixels. Structured as {X, Y, Width, Height}. Use th
 
 ###Functions
 **Map:new** (_name, width, height, tileWidth, tileHeight, orientation, properties_)  
+Creates a new map and returns it.
+
 **Map:updateTiles** ()  
+This will cut the [[Tiles]] out of [[TileSets]] and add them to Map. This needs to be called when a TileSet changes or is added.
+
 **Map:newTileSet** (_img, name, tilew, tileh, width, height, firstgid, space, marg, tprop_)  
+Creates a new [[TileSet]] and adds it to the map.
+
 **Map:newTileLayer** (_name, opacity, prop, draw_)  
+Creates a new [[TileLayer]] and adds it to the map.
+
 **Map:newObjectLayer** (_name, color, opacity, prop, draw_)  
+Creates a new [[ObjectLayer]] and adds it to the map.
+
 **Map:forceRedraw** ()  
 Normally sprite batches are only redrawn when the viewable tiles change. You can call this to force redraw them.
 
 **Map:draw** ()  
+Draws the map. Or more specifically draws the items in Map.drawList in order.
+
 **Map:drawPosition** (_item_)  
+Returns the position of the _item_ inside the Map.drawList. Returns nil if it can't be found.
+
 **Map:fromIso** (_x, y_)
+Turns an isometric location into a world location. The unit length for isometric tiles is always the map's tileHeight. This is both for width and height.
+
 **Map:toIso** (_x, y_)
+Turns a world location into an isometric location.
+
 **Map:setDrawRange** (_x, y, w, h_)  
+Sets the draw range.
+
 **Map:getDrawRange** ()  
+Returns the draw range.
+
 **Map:autoDrawRange** (_tx, ty, scale, pad_)  
+Automatically sets the draw range given the _scale_ and translation (_tx, ty_) of the view.
 
 ##Private
 ###Data
