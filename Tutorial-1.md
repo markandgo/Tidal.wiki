@@ -16,12 +16,14 @@ Now we're going to need a map to load. You can find example maps in the "maps" f
 
 ###Step3
 Now we have all of our required files in our Tutorial1 folder except one. Create an empty file and name it main.lua. Open the main.lua file in a text editor and enter this code:
+
     -- Get Advanced Tiled Loader
     local ATL = require("AdvTiledLoader") 
     -- Use the loader to load the map
     local map = ATL.Loader.load("tut1map.tmx") 
     -- Draw the map
     function love.draw() map:draw() end
+
 Save the file.
 
 ###Step4
