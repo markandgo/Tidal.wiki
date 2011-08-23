@@ -10,10 +10,10 @@ The path to tmx files from the root of your LOVE game. This is prefixed before t
 If set to true then tileset images are padded to the power of two to prevent PO2 syndrome on certain hardware. If tilesets appear white then set this to true. NOTE: this is automatically handled in love 8.0.0.
 
 **Loader.filterMin**     (_default: "nearest"_)  
-The min filter to apply to tileset images when they are loaded. Can be set to _"nearest"_ or _"linear"_.
+The min [filter](http://love2d.org/wiki/%28Image%29:setFilter) to apply to tileset images when they are loaded. Can be set to _"nearest"_ or _"linear"_.
 
 **Loader.filterMax**     (_default: "nearest"_)  
-The max filter to apply to tileset images when they are loaded.  Can be set to _"nearest"_ or _"linear"_.
+The max [filter](http://love2d.org/wiki/%28Image%29:setFilter) to apply to tileset images when they are loaded.  Can be set to _"nearest"_ or _"linear"_.
 
 ###Functions
 **Loader.load**(_filename_)   
@@ -43,7 +43,7 @@ Processes and returns a [[TileSet]] from an XML table.
 Processes and returns a [[TileLayer]] from an XML table.
 
 **Loader._processTileLayerData**(_t_)  
-Processes and returns the (TileLayer.tileData)[TileLayer] portion of a TileLayer from an XML table.
+Processes and returns the tileData of a [[TileLayer]] from an XML table.
 
 **Loader._processObjectLayer**(_t_)  
 Processes and returns an [[Objectlayer]] from an XML table.
