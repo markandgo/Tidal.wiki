@@ -19,16 +19,16 @@ A 2d array that represents the tiles on this layer. What's stored is the tile [g
 If true then the layer is rendered with sprite batches. If false then the layer will not use sprite batches. If nil then map.useSpriteBatch will be used. Note that using sprite batches will break the draw order when using multiple tilesets on the same layer. Using Map.drawAfterTile is also not possible. Sprite batche support is also not available on some hardware.
 
 ###Functions  
-**TileLayer:new** (_map, name, opacity, prop_)
+**TileLayer:new** (_map, name, opacity, prop_)  
 Draws the TileLayer.
 
-**TileLayer:clearAfterTile** ()
+**TileLayer:clearAfterTile** ()  
 Clears the functions that happen after a tile has been drawn.
 
-**TileLayer:drawAfterTile** (_h, w, funct_)
+**TileLayer:drawAfterTile** (_h, w, funct_)  
 Calls the function immediately after a tile has been drawn. Two parameters are passed to it, which is the drawing x and y location of the tile.
 
-**TileLayer:draw**()
+**TileLayer:draw**()  
 Draws the TileLayer.
 
 ##Private
