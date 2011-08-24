@@ -23,7 +23,7 @@ The orientation of the map. Can either be "orthogonal" or "isometric".
 **Map.properties** (_default: {}_)  
 The properties of the map set in Tiled.
 
-**Map.useSpriteBatch** (_default: false_) 
+**Map.useSpriteBatch** (_default: false_)   
 If true then all tile layers will be rendered with sprite batches.
  
 **Map.tileLayers** (_default: {}_)  
