@@ -45,7 +45,7 @@ A list of things the map draws when Map.draw() is called. By default this is jus
 The draw range of the map in pixels. Structured as {X, Y, Width, Height}. Use this to limit the drawing of tile and object layers. Using drawRange is important for performance, especially on large maps.
 
 **Map.drawObjects** (_default: true_)  
-If this is true then [[ObjectLayers]] will be drawn.
+If this is true then [ObjectLayers](ObjectLayers) will be drawn.
 
 ###Functions
 **Map:new** (_name, width, height, tileWidth, tileHeight, orientation, properties_)  
