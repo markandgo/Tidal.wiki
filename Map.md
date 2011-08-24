@@ -42,9 +42,10 @@ The [Tiles](Tile) in the map indexed by id.
 A list of things the map draws when Map.draw() is called. By default this is just the object and tile layers. This is probably what you want to alter to customize what your map draws.
 
 **Map.drawRange** (_default: {}_)  
-The draw range of the map in pixels. Structured as {X, Y, Width, Height}. Use this to limit
+The draw range of the map in pixels. Structured as {X, Y, Width, Height}. Use this to limit the drawing of tile and object layers. Using drawRange is important for performance, especially on large maps.
 
-**Map.drawObjects** (_default: {}_)  
+**Map.drawObjects** (_default: true_)  
+If this is true then [[ObjectLayers]] will be drawn.
 
 ###Functions
 **Map:new** (_name, width, height, tileWidth, tileHeight, orientation, properties_)  
