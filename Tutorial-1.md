@@ -19,6 +19,8 @@ Now we have all of our required files in our Tutorial1 folder except one. Create
 
     -- Get Advanced Tiled Loader
     local ATL = require("AdvTiledLoader") 
+    --  Set maps/ as the base directory for map loading
+    ATL.Loader.path = 'maps/'
     -- Use the loader to load the map
     local map = ATL.Loader.load("tut1map.tmx") 
     -- Draw the map
