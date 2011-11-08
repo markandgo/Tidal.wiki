@@ -32,6 +32,6 @@ Save the file.
 Drag and drop the Tutorial1 folder onto the love executable.
 
 ###Finished
-If you did everything correctly then you should see the map in 
+If you did everything correctly then you should see the map drawn inside LOVE!
 
 [[Tutorial2]]
