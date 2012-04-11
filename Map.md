@@ -39,20 +39,20 @@ The [TileSets](TileSet) in the map indexed by filename.
 The [Tiles](Tile) in the map indexed by id.
 
 **Map.drawList** (_default: {}_)  
-A list of things the map draws when Map.draw() is called. By default this is just the object and tile layers. This is probably what you want to alter to customize what your map draws.
+A list of things the map draws when Map.draw() is called. By default this is simply the object and tile layers. This is probably what you want to alter to customize how your map draws things.
 
 **Map.drawRange** (_default: {}_)  
-The draw range of the map in pixels. Structured as {X, Y, Width, Height}. Use this to limit the drawing of tile and object layers. Using drawRange is important for performance, especially on large maps.
+The draw range of the map in pixels. Structured as {X, Y, Width, Height}. Use this to limit the drawing of tile and object layers to what you see on the screen. Using drawRange is important for performance, especially on large maps.
 
 **Map.drawObjects** (_default: true_)  
 If this is true then [ObjectLayers](ObjectLayers) will be drawn.
 
 ###Functions
 **Map:new** (_name, width, height, tileWidth, tileHeight, orientation, properties_)  
-Creates a new map and returns it.
+Creates a new empty map and returns it. Most likely you'll want to [Load](Loader) a map instead.
 
 **Map:updateTiles** ()  
-This will cut the [Tiles](Tile) out of [TileSets](TileSets) and add them to Map. This needs to be called when a TileSet changes or is added.
+This will cut the [Tiles](Tile) out of [TileSets](TileSets) and add them to Map. This needs to be called when a TileSet changes or is added. Unless you are manually adding TileSets then you shouldn't have to worry about this. Done automatically when a map is [loaded](Loader).
 
 **Map:newTileSet** (_img, name, tilew, tileh, width, height, firstgid, space, marg, tprop_)  
 Creates a new [[TileSet]] and adds it to the map.
@@ -64,7 +64,7 @@ Creates a new [[TileLayer]] and adds it to the map.
 Creates a new [[ObjectLayer]] and adds it to the map.
 
 **Map:forceRedraw** ()  
-Normally sprite batches are only redrawn when the viewable tiles change. You can call this to force redraw them.
+Normally sprite batches are only redrawn when the viewable tiles change. You can call this to force them to redraw.
 
 **Map:draw** ()  
 Draws the map. Or more specifically draws the items in Map.drawList in order.
