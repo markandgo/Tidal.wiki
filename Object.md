@@ -1,24 +1,64 @@
+Objects in ATL are not true objects in that they cannot be extended or subclassed. In fact, they are not meant to function in a game at all. Rather they are just data placeholders that you must dissect and place into your own class system. Again, these _objects_ are not intended to be used in an actual game. They are just data.
+
 ##Public
 ###Data
 **Object.layer** (_default: nil_)    
-The [[ObjectLayer]] that this layer belongs to.
+The [[ObjectLayer]] that the object belongs to.
 
 **Object.name**  (_default: ""_)   
+The name of the object.
+
 **Object.type**  (_default: ""_)   
+The type of the object.
+
 **Object.x**  (_default: 0_)   
+The X coordinant on the [[Map]].
+
 **Object.y**  (_default: 0_)   
+The Y coordinant on the [[Map]].
+
 **Object.width**  (_default: 0_)   
-**Object.height**  (_default: 0_)   
-**Object.gid**  (_default: nil_)   
+The width of the object in unit tiles.
+
+**Object.height**  (_default: 0_)     
+The height of the object in unit tiles.
+  
+**Object.gid**  (_default: nil_)     
+The [[Tile]] ID associated with the object. If the object has an assigned tile then when the object is drawn it will appear as that tile.
+  
 **Object.properties**  (_default: {}_)   
-**Object.draw**  (_default: nil_)   
+The properties set in Tiled.
+
 **Object.drawInfo**  (_default: drawInfo_)   
+This is a table that stores the drawing information of the object. This is different depending on the type of object being drawn. All of this is done automatically. Here are the different values it can have:
+
+*  x - The x drawing location.
+*  y - The y drawing location.
+*  left - The leftmost point on the object
+*  right - The rightmost point on the object
+*  top - The highest point on the object
+*  bottom - the lowest point on the object.
+*  order - The order in which to draw the object. Usually objects are ordered by it's lowest point.
+*  [1-n] - Numerical indexes can contain other drawing information like vertexes for polygon objects.
 
 ###Functions
+**Object:new** (_layer, name, type, x, y, width, height, gid, prop_)    
+Creates and returns a blank object. You shouldn't ever have to do this yourself but the option is there.
+
 **Object:updateDrawInfo** ()    
-**Object:move** (_x, y_)  
+Updates the object's drawInfo table. This should be called when an object moves or changes sizes.
+
+**Object:move** (_x, y_) 
+Moves the object to a relative location.
+ 
 **Object:moveTo** (_x, y_)  
+Moves the object to an absolute location.
+
 **Object:resize** (_w, h_)  
+Resizes the object's dimensions.
+
+**Object:draw** (_x, y, r, g, b, a_)    
+Draws the object.
 
 ***
 ###See Also
