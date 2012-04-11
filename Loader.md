@@ -1,4 +1,4 @@
-The Loader class does pretty much what you think it would do. It loads a Tiled map file and returns a [[Map]] object. Unlike all the other classes you do not need to create an instance of it with .new(). So it's not really a class. It does have some settings you might want to change but otherwise using it is very straightforward. 
+The Loader module loads a Tiled map file with Loader.load() and returns a [[Map]] object. You do not need to create an instance of it with .new(). It does have some settings you might want to change but otherwise using it is very straightforward. 
 
 
 ## Public
@@ -12,8 +12,8 @@ If set to true then tileset images are padded to the power of two to prevent [PO
 **Loader.filterMin**     (_default: "nearest"_)  
 The min [filter](http://love2d.org/wiki/%28Image%29:setFilter) to apply to tileset images when they are loaded. Can be set to _"nearest"_ or _"linear"_.
 
-**Loader.filterMax**     (_default: "nearest"_)  
-The max [filter](http://love2d.org/wiki/%28Image%29:setFilter) to apply to tileset images when they are loaded.  Can be set to _"nearest"_ or _"linear"_.
+**Loader.filterMag**     (_default: "nearest"_)  
+The magnify [filter](http://love2d.org/wiki/%28Image%29:setFilter) to apply to tileset images when they are loaded.  Can be set to _"nearest"_ or _"linear"_.
 
 ###Functions
 **Loader.load**(_filename_)   
