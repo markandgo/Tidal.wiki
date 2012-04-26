@@ -15,6 +15,15 @@ The min [filter](http://love2d.org/wiki/%28Image%29:setFilter) to apply to tiles
 **Loader.filterMag**     (_default: "nearest"_)  
 The magnify [filter](http://love2d.org/wiki/%28Image%29:setFilter) to apply to tileset images when they are loaded.  Can be set to _"nearest"_ or _"linear"_.
 
+**Loader.useSpriteBatch**     (_default: "false"_)  
+This value is copied to map.useSpriteBatch when a new [[Map]] is loaded.
+
+**Loader.drawObjects**     (_default: "true"_)  
+This value is copied to map.drawObjects when a new [[Map]] is loaded. 
+
+**Loader.filterMag**     (_default: "nearest"_)  
+The magnify [filter](http://love2d.org/wiki/%28Image%29:setFilter) to apply to tileset images when they are loaded.  Can be set to _"nearest"_ or _"linear"_.
+
 ###Functions
 **Loader.load**(_filename_)   
 Loads a tiled [[map]] from _filename_ and returns it. The _filename_ is prefixed with _Loader.path_.
