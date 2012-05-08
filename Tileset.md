@@ -25,7 +25,7 @@ The spacing in pixels between each tile.
 The margin in pixels surrounding the entire tile set.
 
 **TileSet.tileProperties** (_default: {}_)  
-Properties of contained tiles indexed by the tile's gid
+Properties of contained tiles indexed by the tile's gid. Copied to tiles when they are cut out of the tileset.
 
 ###Functions
 **TileSet.tilesWide**()  
