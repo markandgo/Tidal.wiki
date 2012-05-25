@@ -13,7 +13,7 @@ The opacity of the layer. 1 = 100%. This is blended into the current alpha.
 The properties of the layer set in Tiled.
 
 **TileLayer.tileData** (_default: {}_)    
-A 2d array that represents the tiles on this layer. What's stored is the tile [gids](gid). The tiles themselves are looked up in the [[Map]] when the layer is drawn.
+A [[grid]] that stores all of the tiles on the layer.
 
 **TileLayer.useSpritebatch** (_default: nil_)    
 If true then the layer is rendered with sprite batches. If false then the layer will not use sprite batches. If nil then map.useSpriteBatch will be used. Note that using sprite batches will break the draw order when using multiple tilesets on the same layer. Using Map.drawAfterTile is also not possible. Sprite batches support is also not available on some hardware.
