@@ -9,13 +9,13 @@ To create a bare-bones love game, load a Tiled map, and then display it.
 First just create a folder with nothing in it and called it "Tutorial1".
 
 ###Step2
-Advanced Tiled Loader comes with a set of examples that's used to show how to set it up. You might want to take a good look at these examples later but right now let's disregard them and just take the core ATL files out and load our own map. The core files are located in the folder called AdvTiledLoader. Copy this folder to your freshly created Tutorial1 folder.
+Now we will need the core ATL files. If you haven't already, download the release files from github. In the release locate the colder called AdvTiledLoader. Copy this folder to your freshly created Tutorial1 folder.
 
 ###Step2
-Now we're going to need a map to load. You can find example maps in the "maps" folder in the Advanced Tiled Loader release files or in the "example" folder in your Tiled distribution. Go ahead and create another folder called "maps" in your Tutorial1 folder and copy one of the example maps (like desert.tmx) and its tileset image to this folder. Rename the map to "tut1map.tmx". Be sure not to rename the tileset image or the map won't know where to find it.
+Now we're going to need a map to load. Create a new folder called "maps" inside the Tutorial1 folder. Then navigate to the release files and open up the maps folder. Copy the files "desert.tmx" (map file) and "tmw_desert_spacing.png" (tileset image) to the maps folder we just created in Tutorial1.
 
 ###Step3
-Now we have all of our required files in our Tutorial1 folder except one. Create an empty file and name it main.lua. Open the main.lua file in a text editor and enter this code:
+Now we have all of our required files in our Tutorial1 folder except one. Create an empty file at the root and name it main.lua. Open the main.lua file in a text editor and enter this code:
 
 ```lua
     -- Get Advanced Tiled Loader
@@ -25,7 +25,7 @@ Now we have all of our required files in our Tutorial1 folder except one. Create
     ATL.Loader.path = 'maps/'
 
     -- Use the loader to load the map
-    local map = ATL.Loader.load("tut1map.tmx") 
+    local map = ATL.Loader.load("desert.tmx") 
 
     -- Draw the map
     function love.draw() map:draw() end
