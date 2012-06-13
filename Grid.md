@@ -25,7 +25,7 @@ Sets the value of a single cell.
 Sets the value to a rectangle area of cells.
 
 **Grid:iterate()** ()    
-Iterates over all existing values of a cell. Order is not guaranteed.
+Iterates over all existing values of the grid. Order is not guaranteed.
 
 **Grid:rectangle()** (_startX, startY, endX, endY, includeNil_)    
 Iterates over a rectangle shape of cells. Order is left-to-right, top-to-bottom. If includeNil is not true then empty cells are ignored.
