@@ -9,7 +9,7 @@ To create a bare-bones love game, load a Tiled map, and then display it.
 First just create a folder with nothing in it and called it "Tutorial1".
 
 ###Step2
-Now we will need the core ATL files. If you haven't already, download the release files from github. In the release locate the colder called AdvTiledLoader. Copy this folder to your freshly created Tutorial1 folder.
+Now we will need the core ATL files. If you haven't already, download the release files from github. In the release locate the folder called AdvTiledLoader. Copy this folder to your freshly created Tutorial1 folder.
 
 ###Step2
 Now we're going to need a map to load. Create a new folder called "maps" inside the Tutorial1 folder. Then navigate to the release files and open up the maps folder. Copy the files "desert.tmx" (map file) and "tmw_desert_spacing.png" (tileset image) to the maps folder we just created in Tutorial1.
