@@ -7,7 +7,7 @@ The Loader module loads a Tiled map file with Loader.load() and returns a [[Map]
 The path to tmx files from the root of your LOVE game. This is prefixed before the filename when you try and load a map. Handy if you have all your map files in one place but don't want to type the full path all the time.
   
 **Loader.fixPO2**     (_default: false_)  
-If set to true then tileset images are padded to the power of two to prevent [PO2 syndrome](http://love2d.org/wiki/PO2_Syndrome) on certain hardware. If tilesets appear white then set this to true. NOTE: this is automatically handled in love 8.0.0.
+If set to true then tileset images are padded to the power of two to prevent [PO2 syndrome](http://love2d.org/wiki/PO2_Syndrome) on certain hardware. If tilesets appear white then set this to true. NOTE: this is automatically handled in love 0.8.0.
 
 **Loader.filterMin**     (_default: "nearest"_)  
 The min [filter](http://love2d.org/wiki/%28Image%29:setFilter) to apply to tileset images when they are loaded. Can be set to _"nearest"_ or _"linear"_.
