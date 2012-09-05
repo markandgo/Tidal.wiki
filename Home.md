@@ -11,7 +11,7 @@ Here's the class documentation.
 [[Tile]]  
 [[TileLayer]]  
 [[TileSet]]   
-[[CustomLayer]] 
+[[CustomLayer]]    
 [[Grid]]
   
 [[Other]]  
