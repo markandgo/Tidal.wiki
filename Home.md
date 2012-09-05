@@ -10,7 +10,8 @@ Here's the class documentation.
 [[ObjectLayer]]  
 [[Tile]]  
 [[TileLayer]]  
-[[TileSet]]    
+[[TileSet]]   
+[[CustomLayer]] 
 [[Grid]]
   
 [[Other]]  
