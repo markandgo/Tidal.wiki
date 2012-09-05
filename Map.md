@@ -26,11 +26,8 @@ The properties of the map set in Tiled.
 **Map.useSpriteBatch** (_default: false_)   
 If true then all tile layers will be rendered with sprite batches.
  
-**Map.tileLayers** (_default: {}_)  
-The [TileLayers](TileLayer) in the map indexed by name.
-
-**Map.objectLayers** (_default: {}_)  
-The [ObjectLayers](ObjectLayer) in the map index by name.
+**Map.layers** (_default: {}_)  
+The [TileLayers](TileLayer), [ObjectLayers](ObjectLayer), and [CustomLayers](CustomLayer) in the map indexed by name.
 
 **Map.tilesets** (_default: {}_)  
 The [TileSets](TileSet) in the map indexed by filename.
@@ -38,8 +35,8 @@ The [TileSets](TileSet) in the map indexed by filename.
 **Map.tiles** (_default: {}_)  
 The [Tiles](Tile) in the map indexed by id.
 
-**Map.drawList** (_default: {}_)  
-A list of things the map draws when Map.draw() is called. By default this is simply the object and tile layers. This is probably what you want to alter to customize how your map draws things.
+**Map.layerOrder** (_default: {}_)  
+A list of the [layers] in the map in the order they are drawn.
 
 **Map.drawRange** (_default: {}_)  
 The draw range of the map in pixels. Structured as {X, Y, Width, Height}. Use this to limit the drawing of tile and object layers to what you see on the screen. Using drawRange is important for performance, especially on large maps.
@@ -57,11 +54,14 @@ This will cut the [Tiles](Tile) out of [TileSets](TileSets) and add them to Map.
 **Map:newTileSet** (_img, name, tilew, tileh, width, height, firstgid, space, marg, tprop_)  
 Creates a new [[TileSet]] and adds it to the map.
 
-**Map:newTileLayer** (_name, opacity, prop, draw_)  
+**Map:newTileLayer** (_name, opacity, properties, position_)  
 Creates a new [[TileLayer]] and adds it to the map.
 
-**Map:newObjectLayer** (_name, color, opacity, prop, draw_)  
+**Map:newObjectLayer** (_name, color, opacity, properties, position_)  
 Creates a new [[ObjectLayer]] and adds it to the map.
+
+**Map:newCustomLayer** (_name, position, layer_)  
+Creates a new [[CustomLayer]] and adds it to the map.
 
 **Map:forceRedraw** ()  
 Normally sprite batches are only redrawn when the viewable tiles change. You can call this to force them to redraw.
@@ -101,10 +101,10 @@ A table holding the tile range which is the range of displayed tiles. Similar to
 **Map._previousTileRange** (_default: {}_)  
 The tile range from the last call to Map._updateTileRange. This is used to see if there has been a change in the tile range. If there's a change then sprite batches must be drawn.
 
-**Map._specialRedraw** (_default: true_)  
+**Map._redraw** (_default: true_)  
 If true when the tile layers are drawn then they will redraw sprite batches.
 
-**Map._forceSpecialRedraw** (_default: false_)  
+**Map._forceRedraw** (_default: false_)  
 If true then then special redraw will be force for the next Map.updateTileRange call.
 
 **Map._previousUseSpriteBatch** (_default: false_)  
