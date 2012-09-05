@@ -36,7 +36,7 @@ The [TileSets](TileSet) in the map indexed by filename.
 The [Tiles](Tile) in the map indexed by id.
 
 **Map.layerOrder** (_default: {}_)  
-A list of the [layers] in the map in the order they are drawn.
+A list of the layers in the map in the order they are drawn.
 
 **Map.drawRange** (_default: {}_)  
 The draw range of the map in pixels. Structured as {X, Y, Width, Height}. Use this to limit the drawing of tile and object layers to what you see on the screen. Using drawRange is important for performance, especially on large maps.
