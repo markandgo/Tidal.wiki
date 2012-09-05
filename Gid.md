@@ -1,4 +1,4 @@
-The gid (group identifier) of a [[Tile]] is what makes it unique among other tiles. If you know a tile's gid you can retrieve it from a map using the table [Map.tiles](Map).
+The gid (global id) of a [[Tile]] is what makes it unique among other tiles. If you know a tile's gid you can retrieve it from a map using the table [Map.tiles](Map).
 
 An example:
 
