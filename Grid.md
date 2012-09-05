@@ -1,20 +1,11 @@
-The grid is a 2d data structure. It makes accessing data and iterating over it is much easier than a standard 2d array. This is used as a structure for [TileLayer's](TileLayer) tileData.
+The grid is a 2d data structure. It makes accessing data and iterating over it is much easier than a standard 2d array. [TileLayers](TileLayer) extend this class and uses it to store tiles.
 
 ## Public
 ### Data
 **Grid.cells** (_default: {}_)  
 The cells of the grid. This is just a standard 2d array that stores all of the data.
 
-**Grid.cells.mt** (_default: {__mode = ""}_)  
-The cells' metatable. This is used to weaken the cells.
-
 ###Functions
-**Grid:weaken()** ()   
-This weakens the grid so that data can be freed if there are no other references that exist. You shouldn't ever need to use this.
-
-**Grid:unweaken()** ()   
-Unweakens the grid.
-
 **Grid:get()** (_x, y_)   
 Gets data from a single cell. Returns nil if the cell does not exist.
 
