@@ -66,8 +66,11 @@ Creates a new [[CustomLayer]] and adds it to the map.
 **Map:forceRedraw** ()  
 Normally sprite batches are only redrawn when the viewable tiles change. You can call this to force them to redraw.
 
+**Map:callback** (_name, ..._)  
+Forwards a callback to all layers inside layerOrder. If a layer has a function with the same name as the callback then it will be triggered. The most common callback is draw but other callbacks can be used to give functionality to custom layers. 
+
 **Map:draw** ()  
-Draws the map. Or more specifically draws the items in Map.drawList in order.
+Draws the map. This is just a shortcut for Map:callback("draw").
 
 **Map:drawPosition** (_item_)  
 Returns the position of the _item_ inside the Map.drawList. Returns nil if it can't be found.
