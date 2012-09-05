@@ -13,12 +13,16 @@ Here's the class documentation.
 [[TileSet]]   
 [[CustomLayer]]    
 [[Grid]]
-  
-[[Other]]  
+
 
 If you're just starting out you might want to do the tutorials.
 
 [[Tutorial 1]] - Setting up and drawing a map  
-[[Tutorial 2]] - Customizing Advanced Tiled Loader  
-[[Tutorial 3]] - Manipulating the draw list  
-[[Tutorial 4]] - Using objects  
+[[Tutorial 2]] - Basic operations     
+[[Tutorial 3]] - Using custom layers and callbacks     
+[[Tutorial 4]] - Animated tiles     
+     
+     
+Other articles.
+     
+[[gid]]
