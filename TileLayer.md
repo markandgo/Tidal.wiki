@@ -1,3 +1,5 @@
+A TileLayer is a collection of tiles to be drawn. It is an extension of the [[Grid]] class and has all of the same functions. It uses the grid functions to store and operate on the tiles it contains. See [[Basic Operations]] for more information.
+
 ##Public
 ###Data
 **TileLayer.name** (_default: nil_)    
@@ -11,9 +13,6 @@ The opacity of the layer. 1 = 100%. This is blended into the current alpha.
 
 **TileLayer.properties** (_default: {}_)    
 The properties of the layer set in Tiled.
-
-**TileLayer.tileData** (_default: {}_)    
-A [[grid]] that stores all of the tiles on the layer.
 
 **TileLayer.useSpritebatch** (_default: nil_)    
 If true then the layer is rendered with sprite batches. If false then the layer will not use sprite batches. If nil then map.useSpriteBatch will be used. Note that using sprite batches will break the draw order when using multiple tilesets on the same layer. Using Map.drawAfterTile is also not possible. Sprite batches support is also not available on some hardware.
