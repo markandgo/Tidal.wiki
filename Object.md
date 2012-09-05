@@ -46,16 +46,7 @@ This is a table that stores the drawing information of the object. This is diffe
 Creates and returns a blank object. You shouldn't ever have to do this yourself but the option is there.
 
 **Object:updateDrawInfo** ()    
-Updates the object's drawInfo table. This should be called when an object moves or changes sizes.
-
-**Object:move** (_x, y_) 
-Moves the object to a relative location.
- 
-**Object:moveTo** (_x, y_)  
-Moves the object to an absolute location.
-
-**Object:resize** (_w, h_)  
-Resizes the object's dimensions.
+Updates the object's drawInfo table. This should be called if an object moves or changes sizes.
 
 **Object:draw** (_x, y, r, g, b, a_)    
 Draws the object.
