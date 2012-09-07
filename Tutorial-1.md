@@ -38,4 +38,4 @@ Drag and drop the Tutorial1 folder onto the love executable.
 __Finished__    
 If you did everything correctly then you should see the map drawn inside LOVE!
 
-[[Tutorial2]]
+[Next: Tutorial 2 - Basic Operations](Tutorial2)

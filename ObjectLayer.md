@@ -18,6 +18,9 @@ The objects that belong to this layer indexed by type.
 **ObjectLayer.properties** (_default: {}_)  
 The properties set by Tiled.
 
+**ObjectLayer.class** (_default: "ObjectLayer"_)  
+The class name
+
 ###Functions
 **ObjectLayer.newObject** (_name, type, x, y, width, height, gid, prop_)  
 Creates a new object and adds it to the layer. See [Object.new](Object)

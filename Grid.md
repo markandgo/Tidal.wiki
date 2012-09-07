@@ -28,7 +28,10 @@ Iterate over a line shape of cells. Set noDiag to true to keep from traversing d
 Iterate over a circle shape of cells. If includeNil is not true then empty cells are ignored.
 
 **Grid:clean()** ()    
-Cleans the grid of empty cells.
+Cleans the grid of empty rows.
+
+**Grid:clear()** ()    
+Clears the grid of all cells.
 
 **Grid:__call()** (_x, y_)    
 Calling the grid like a function will make it act like Grid:get().

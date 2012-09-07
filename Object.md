@@ -41,6 +41,10 @@ This is a table that stores the drawing information of the object. This is diffe
 *  order - The order in which to draw the object. Usually objects are ordered by it's lowest point.
 *  [1-n] - Numerical indexes can contain other drawing information like vertexes for polygon objects.
 
+**Object.class** (_default: "Object"_)  
+The class name  
+
+
 ###Functions
 **Object:new** (_layer, name, type, x, y, width, height, gid, prop_)    
 Creates and returns a blank object. You shouldn't ever have to do this yourself but the option is there.

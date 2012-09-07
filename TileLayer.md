@@ -17,6 +17,9 @@ The properties of the layer set in Tiled.
 **TileLayer.useSpritebatch** (_default: nil_)    
 If true then the layer is rendered with sprite batches. If false then the layer will not use sprite batches. If nil then map.useSpriteBatch will be used. Note that using sprite batches will break the draw order when using multiple tilesets on the same layer. Using Map.drawAfterTile is also not possible. Sprite batches support is also not available on some hardware.
 
+**TileLayer.class** (_default: "TileLayer"_)  
+The class name
+
 ###Functions  
 **TileLayer:new** (_map, name, opacity, prop_)  
 Draws the TileLayer.

@@ -27,6 +27,9 @@ The margin in pixels surrounding the entire tile set.
 **TileSet.tileProperties** (_default: {}_)  
 Properties of contained tiles indexed by the tile's gid. Copied to tiles when they are cut out of the tileset.
 
+**TileSet.class** (_default: "TileSet"_)  
+The class name
+
 ###Functions
 **TileSet.tilesWide**()  
 Returns how many tiles wide the tileset would be given the current settings.

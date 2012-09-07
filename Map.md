@@ -44,6 +44,9 @@ The draw range of the map in pixels. Structured as {X, Y, Width, Height}. Use th
 **Map.drawObjects** (_default: true_)  
 If this is true then [ObjectLayers](ObjectLayers) will be drawn.
 
+**Map.class** (_default: "Map"_)  
+The class name  
+
 ###Functions
 **Map:new** (_name, width, height, tileWidth, tileHeight, orientation, properties_)  
 Creates a new empty map and returns it. Most likely you'll want to [Load](Loader) a map instead.

@@ -20,7 +20,10 @@ The height of the tile in pixels.
 **Tile.properties**   (_default: {}_)  
 The properties of the tile set in Tiled.
 
-### Data
+**Tile.class** (_default: "Tile"_)  
+The class name
+
+### Functions
 **Tile.draw** (_x, y, rotation, scaleX, scaleY, offsetX, offsetY_)  
 Draws the tile.
 
