@@ -1,4 +1,4 @@
-Objects in ATL are not true objects in that they cannot be extended or subclassed. In fact, they are not meant to function in a game at all. Rather they are just data placeholders that you must dissect and place into your own class system. Again, these _objects_ are not intended to be used in an actual game. They are just data.
+Objects in ATL are not true objects in that they cannot be extended or subclassed. In fact, they are not meant to function in a game at all. Rather they are just data placeholders that you must dissect to create your own objects into your own class system in [CustomLayers](CustomLayer). Again, these _objects_ are not intended to be used in an actual game. They are just data.
 
 ##Public
 ###Data
