@@ -28,6 +28,9 @@ Creates a new object and adds it to the layer. See [Object.new](Object)
 **ObjectLayer.draw** ()  
 Draws the object layer.
 
+**ObjectLayer.toCustomLayer** (_convert_)  
+Converts an object layer into a [[CustomLayer]]. The metatable and therefore all class functions are stripped of the layer allowing the you to define it any way you want. All of the data is retained. You may also pass a function that _converts_ all of the objects into custom objects. The function takes an [[Object]] as a parameter and must return the new custom object.
+
 ***
 ###See Also
 [[Object]]  
