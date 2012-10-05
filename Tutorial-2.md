@@ -35,7 +35,7 @@ function love.draw()
 	love.graphics.translate( math.floor(tx), math.floor(ty) )
 	
 	-- Set the draw range. Setting this will significantly increase drawing performance.
-	map:autoDrawRange( math.floor(tx), math.floor(ty), 1, pad)
+	map:autoDrawRange( math.floor(tx), math.floor(ty), 1, 10)
 	
 	-- Draw the map
 	map:draw()
