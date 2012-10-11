@@ -11,28 +11,28 @@ callbacks using [Map.callback()](Map)
 __Step 1__    
 If you don't have the files from [[Tutorial-2]] then download them [here](files/Tutorial_2.zip).
 
-__Step 2__
+__Step 2__     
 Before we start we need to have a clean [[ObjectLayer]]. Load up the desert.tmx file inside 
 Tiled and delete all of the object layers currently in the map. Then create a new empty layer 
 called "Objects". 
 
-__Step 3__
+__Step 3__     
 Select the "Insert Object" brush. Hold down Ctrl and left click a tile in the top-left corner of 
 the map to create a single tile-sized object. Right click the newly created object and go to 
 "Object Properties". For the name, type in "Player". Hit OK and save the map.
 
-__Step 4__
+__Step 4__     
 Now download the following image and place it into the tutorial folder. We're going to use it for 
-an image for our player. Name the image "guy.png".
+an image for our player. Name the image "guy.png".     
 [[images/guy.png]]
 
-__Step 5__
+__Step 5__     
 Now we are going to replace the [[ObjectLayer]] with a [[CustomLayer]] while converting the old 
 player object to a custom one. [Objects](Object) in Advanced Tiled Loader are generic and are very 
 limited in their functionality. Typically you only read data from Objects and create your own 
 custom layer to replace it.
 
-`````lua
+```lua
 -- Shortcut to the layer
 local layer = map("Objects")
 
@@ -51,7 +51,7 @@ end
 
 -- Convert the object layer into a custom layer. Pass the conversion function.
 layer:toCustomLayer(convertPlayer)
-`````
+```
 
 Converting an ObjectLayer to a custom layer will strip it of its metatable and all class fuctions 
 but now we're able to customize it however we want. Notice how we created a conversion function for 
@@ -60,10 +60,10 @@ return your own custom objects. The layer will replace the old objects inside th
 table. The conversion function is completely optional. If you choose to omit it then the old objects 
 remain intact.     
 
-__Step 5__
+__Step 5__     
 Let's continue defining our custom layer.
 
-`````lua
+```lua
 -- Custom layer draw function
 function layer:draw()
 	for k,obj in pairs(self.objects) do
@@ -86,22 +86,22 @@ function layer:keypressed(k)
 	if k == "d" then player.x = player.x + map.tileWidth end
 	if k == "s" then player.y = player.y + map.tileHeight end
 end
-`````
+```
 
 Now we've defined two new functions: layer.draw() and layer.keypressed(). At this point 
 layer.draw() would be called automatically because when the map is drawn it will look for a 
 function named "draw" in any contained layers and call it. layer.keypressed() would not be called 
 but we're about to change that.
 
-__Step 6__
+__Step 6__     
 Let's forward the love.keypressed callback to the map.
 
-`````lua
+```lua
 -- Forward the keypressed event
 function love.keypressed(...)
 	map:callback("keypressed", ...)
 end
-`````
+```
 
 That's all there is too it! When you forward callbacks the map will try to find the function with 
 that name in all of the contained layers and then call it. Sound familiar? That's because Map:draw() 
@@ -113,5 +113,5 @@ You should now have the knowledge to be able to extend Advanced Tiled Loader to 
 game. 
 
 [Previous: Tutorial 2 - Basic tile operations](Tutorial-2)    
-[Next: Tutorial 4 - Customizing further](Tutorial-4)   
+[Next: Tutorial 4 - Customizing further](Tutorial-4)   *Not finished*     
 [[Home]] 
