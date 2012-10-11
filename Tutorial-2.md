@@ -14,7 +14,7 @@ __Step 2__
 To create the camera we're going to need to define a translation vector and love.update(). 
 Append this to the end of main.lua created in tutorial1:
 
-`````lua
+```lua
 -- Define the translation
 local tx, ty = 0, 0
 
@@ -25,12 +25,12 @@ function love.update(dt)
 	if love.keyboard.isDown("left") then tx = tx + 250*dt end
 	if love.keyboard.isDown("right") then tx = tx - 250*dt end
 end
-`````
+```
 
 __Step 2__    
 We need to redefine love.draw() to include the camera changes. Let's also set the [[Draw Range]] while we're at it.
 
-`````lua
+```lua
 -- Redefine love.draw to include the camera features
 function love.draw()
 	
@@ -44,7 +44,7 @@ function love.draw()
 	map:draw()
 	
 end
-`````
+```
 
 Notice that we floored the translation value. Rendering does some funny things if the 
 translation coordinants aren't integers.
@@ -53,7 +53,7 @@ __Step 3__
 Now that we have our camera and we can move around. Let's play with the tiles a bit. 
 Let's swap the tiles (0,12) and (1,13). Append this to the end of the file:
 
-`````lua
+```lua
 -- Save the tiles
 local greenBush = map("Ground")(0,12)
 local brownBush = map("Ground")(1,13)
@@ -61,7 +61,7 @@ local brownBush = map("Ground")(1,13)
 -- Swap the tiles
 map("Ground"):set(0,12, brownBush)
 map("Ground"):set(1,13, greenBush)
-`````
+```
 
 [[images/Tutorial-2 TileSwap.png]]
 
@@ -76,7 +76,7 @@ Now that we've changed the tile properties we need to go through each tile and f
 All of the tile types are stored inside map.tiles so we just need to iterate through them all and 
 find the ones we want.
 
-`````lua
+```lua
 -- Go through each tile and store the ones that have names
 local tiles = {}
 for id, tile in pairs(map.tiles) do
@@ -84,7 +84,7 @@ for id, tile in pairs(map.tiles) do
 		tiles[tile.properties.name] = tile
 	end
 end
-`````
+```
 
 Great! If you did everything correctly then tiles["Green Bush"] and tiles["Brown Bush"] should exist.
 
@@ -94,7 +94,7 @@ the brown and green bushes. To do this we need to iterate through the layer like
 map.tiles in step 4. TileLayers have a special function to do this called iterate(). 
 This is how you use it:
 
-`````lua
+```lua
 -- Go through each tile and swap the brown and green bushes
 for x, y, tile in map("Ground"):iterate() do
 	if tile.properties.name == "Green Bush" then
@@ -103,7 +103,7 @@ for x, y, tile in map("Ground"):iterate() do
 		map("Ground"):set(x, y, tiles["Green Bush"])
 	end
 end
-`````
+```
 
 [[images/Tutorial-2 TileSwap2.png]]
 
