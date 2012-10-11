@@ -25,5 +25,5 @@ If you're just starting out you might want to do the tutorials.
      
 Other articles.
      
-[[gid]]
+[[gid]]     
 [[Draw Range]]
