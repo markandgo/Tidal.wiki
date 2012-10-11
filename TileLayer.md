@@ -14,6 +14,9 @@ The opacity of the layer. 1 = 100%. This is blended into the current alpha.
 **TileLayer.properties** (_default: {}_)    
 The properties of the layer set in Tiled.
 
+**TileLayer.visible** (_default: true_)     
+If false then the layer will not be drawn.
+
 **TileLayer.useSpritebatch** (_default: nil_)    
 If true then the layer is rendered with sprite batches. If false then the layer will not use sprite batches. If nil then map.useSpriteBatch will be used. Note that using sprite batches will break the draw order when using multiple tilesets on the same layer. Using Map.drawAfterTile is also not possible. Sprite batches support is also not available on some hardware.
 
@@ -35,17 +38,23 @@ Draws the TileLayer.
 
 ##Private
 ###Data
+**TileLayer._redraw** (_default: true_)  
+If this is true then the sprite batches need to be redrawn.
+
+**TileLayer._tileRange** (_default: {0,0,0,0}_)  
+Keeps track of the range of viewable tiles. 
+
+**TileLayer._previosuTileRange** (_default: {0,0,0,0}_)  
+The tile range in last draw callback. This is compared to the current tile range. If there are any changes then sprite batches must be redrawn.
+
 **TileLayer._batches** (_default: {}_)  
 Stores sprite batches for each [[TileSet]].
 
-**TileLayer._flippedTiles** (_default: {}_)  
+**TileLayer._flippedTiles** (_default: [[Grid]]_)  
 Stores the flipped tile locations.
 
-**TileLayer._afterTileFunctions** (_default: {}_)  
+**TileLayer._afterTileFunctions** (_default: [[Grid]]_)  
 Stores functions passed by TileLayer.drawAfterTile.
-
-**TileLayer._afterTileFunctions** (_default: {}_)  
-Stores the indexes used in TileLayer._afterTileFunctions.
 
 **TileLayer._previousUseSpriteBatch** (_default: false_)  
 The previous value of TileLayer.useSpriteBatch. This is used to detect any changes to the value. If there are any changes then sprite batches are redrawn.

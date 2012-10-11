@@ -18,6 +18,9 @@ The objects that belong to this layer indexed by type.
 **ObjectLayer.properties** (_default: {}_)  
 The properties set by Tiled.
 
+**ObjectLayer.visible** (_default: true_)     
+If false then the layer will not be drawn
+
 **ObjectLayer.class** (_default: "ObjectLayer"_)  
 The class name
 
@@ -27,6 +30,8 @@ Creates a new object and adds it to the layer. See [Object.new](Object)
  
 **ObjectLayer.draw** ()  
 Draws the object layer.
+
+**ObjectLayer.toCustomLayer** ()
 
 ***
 ###See Also

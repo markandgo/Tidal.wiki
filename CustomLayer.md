@@ -1,6 +1,6 @@
-A custom layer is a layer that is user defined. It can be placed inside of a map's layerOrder table just like TileLayers and ObjectLayers. The name is merely an abstraction. Custom layers can be any table and have no specific class structure.   
+A custom layer is a layer that is user defined. It can be placed inside of a map's layerOrder table just like TileLayers and ObjectLayers. The name is merely an abstraction. Custom layers have no specific class structure.   
 
-To create a custom layer you should use [Map.newCustomLayer](Map). You can give it an already made layer or it will return a new empty one.   
+To create a custom layer you should use [Map.newCustomLayer()](Map). You can give it an already made layer or it will return a new empty one. Additionally you may convert an [[ObjectLayer]] to a custom layer by using ObjectLayer.toCustomLayer().
 
 When any layer is inserted into a map's layerOrder all callbacks triggered with map.callback() are then forwarded to it. The most common one being _draw_. Any callback can be triggered by the user.
 
@@ -29,18 +29,21 @@ end
 -- On update, move the rectangle and have it bounce off the edge of the screen.
 function customLayer:update(dt)
   rect.x = rect.x + rect.speed * dt * rect.direction
-  if rect.x < 0 then rect.direction = 1 end
-  if rect.x + rect.size > love.graphics.getWidth() then rect.direction = -1 end
+  if rect.x < 0 then rect.direction = 1   if rect.x + rect.size > love.graphics.getWidth() then rect.direction = -1 end
 end
-```
 
-## Public
+
+## 
 ### Data
-**CustomLayer.name**   (_default: nil_)  
-The name of the layer.
 
 **CustomLayer.class**   (_default: "CustomLayer"_)  
 The class name
+
+**CustomLayer.map**   (_default: parent map_)  
+The map that the layer is contained in.
+
+**CustomLayer.name**   (_default: nil_)  
+The name of the layer.
 
 ***
 ###See Also

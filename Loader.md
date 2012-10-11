@@ -1,5 +1,11 @@
-The Loader module loads a Tiled map file with Loader.load() and returns a [[Map]] object. You do not need to create an instance of it with new(). It does have some settings you might want to change but otherwise using it is very straightforward. 
+The Loader module loads a Tiled map (.tmx) with Loader.load() and returns a [[Map]] object. You do not need to create an instance of it with new(). It does have some settings you might want to change but otherwise using it is very straightforward. 
 
+Example:
+`````lua
+local Loader = require "AdvTiledLoader.Loader"
+Loader.path = "maps\"
+local map = ATL.Loader.load("MyTiledMap.tmx")
+`````
 
 ## Public
 ### Data
@@ -12,11 +18,11 @@ The min [filter](http://love2d.org/wiki/%28Image%29:setFilter) to apply to tiles
 **Loader.filterMag**     (_default: "nearest"_)  
 The magnify [filter](http://love2d.org/wiki/%28Image%29:setFilter) to apply to tileset images when they are loaded.  Can be set to _"nearest"_ or _"linear"_.
 
-**Loader.useSpriteBatch**     (_default: "false"_)  
-This value is copied to map.useSpriteBatch when a new [[Map]] is loaded.
+**Loader.useSpriteBatch**     (_default: "true"_)  
+This value is copied to map.useSpriteBatch when a new [[Map]] is loaded. If false then sprite batches will not be used to draw the map.
 
 **Loader.drawObjects**     (_default: "true"_)  
-This value is copied to map.drawObjects when a new [[Map]] is loaded. 
+This value is copied to map.drawObjects when a new [[Map]] is loaded. If false then [[ObjectLayers]] will not be drawn.
 
 ###Functions
 **Loader.load**(_filename_)   

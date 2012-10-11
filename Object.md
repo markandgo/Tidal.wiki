@@ -25,6 +25,9 @@ The height of the object in unit tiles.
   
 **Object.gid**  (_default: nil_)     
 The [[Tile]] ID associated with the object. If the object has an assigned tile then when the object is drawn it will appear as that tile.
+
+**Object.visible** (_default: true_)     
+If false then the object will not be drawn.
   
 **Object.properties**  (_default: {}_)   
 The properties set in Tiled.

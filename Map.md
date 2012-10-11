@@ -25,6 +25,33 @@ The properties of the map set in Tiled.
 
 **Map.useSpriteBatch** (_default: false_)   
 If true then all tile layers will be rendered with sprite batches.
+
+**Map.visible** (_default: true_)     
+If false then the map will not be drawn.
+
+**Map.viewX** (_default: 0_)     
+The x coordinant for the top-left of the viewable area.
+
+**Map.viewY** (_default: 0_)     
+The x coordinant for the top-left of the viewable area.
+
+**Map.viewW** (_default: love.graphics.getWidth()_)     
+The width of the viewable area.
+
+**Map.viewH** (_default: love.graphics.getHeight()_)     
+The height of the viewable area.
+
+**Map.viewScaling** (_default: 1_)     
+The scaling of the view. 1 = 100% size.
+
+**Map.viewPadding** (_default: true_)     
+The padding around the view area. Use this if for some reason you can see parts of the map not being drawn.
+
+**Map.offsetX** (_default: true_)     
+The horizontal offset for the map.
+
+**Map.offsetY** (_default: true_)     
+The vertical offset for the map.
  
 **Map.layers** (_default: {}_)  
 The [TileLayers](TileLayer), [ObjectLayers](ObjectLayer), and [CustomLayers](CustomLayer) in the map indexed by name.
@@ -37,9 +64,6 @@ The [Tiles](Tile) in the map indexed by id.
 
 **Map.layerOrder** (_default: {}_)  
 A list of the layers in the map in the order they are drawn.
-
-**Map.drawRange** (_default: {}_)  
-The draw range of the map in pixels. Structured as {X, Y, Width, Height}. Use this to limit the drawing of tile and object layers to what you see on the screen. Using drawRange is important for performance, especially on large maps.
 
 **Map.drawObjects** (_default: true_)  
 If this is true then [ObjectLayers](ObjectLayers) will be drawn.
@@ -75,8 +99,14 @@ Forwards a callback to all layers inside layerOrder. If a layer has a function w
 **Map:draw** ()  
 Draws the map. This is just a shortcut for Map:callback("draw").
 
-**Map:drawPosition** (_item_)  
-Returns the position of the _item_ inside the Map.drawList. Returns nil if it can't be found.
+**Map:layerPosition** (_layer_)  
+Returns the position of the _layer_ inside the Map.drawList. Returns nil if it can't be found.
+
+**Map:swapLayers** (_layer1, layer2_)  
+Swaps the position of two layers inside Map.layerPosition
+
+**Map:removeLayer** (_layer_)  
+Removes a layer completely from the map.
 
 **Map:fromIso** (_x, y_)
 Turns an isometric location into a world location. The unit length for isometric tiles is always the map's tileHeight. This is both for width and height.
@@ -87,11 +117,14 @@ Turns a world location into an isometric location.
 **Map:setDrawRange** (_x, y, w, h_)  
 Sets the draw range.
 
+**Map:autoDrawRange** (_tx, ty, scale, pad_)  
+Automatically sets the draw range given the _scale_ and translation (_tx, ty_) of the view.
+
 **Map:getDrawRange** ()  
 Returns the draw range.
 
-**Map:autoDrawRange** (_tx, ty, scale, pad_)  
-Automatically sets the draw range given the _scale_ and translation (_tx, ty_) of the view.
+**Map:__call** (_layerName_)
+Calling the map like a function with a layer name as a parameter will return that layer.
 
 ##Private
 ###Data
@@ -101,20 +134,15 @@ The width of the widest tile on the map.
 **Map._highestTile** (_default: 0_)  
 The height of the tallest tile on the map
 
-**Map._tileRange** (_default: {}_)  
-A table holding the tile range which is the range of displayed tiles. Similar to map.drawRange except that is for displayed pixels.
-
-**Map._previousTileRange** (_default: {}_)  
-The tile range from the last call to Map._updateTileRange. This is used to see if there has been a change in the tile range. If there's a change then sprite batches must be drawn.
-
-**Map._redraw** (_default: true_)  
-If true when the tile layers are drawn then they will redraw sprite batches.
-
 **Map._forceRedraw** (_default: false_)  
 If true then then special redraw will be force for the next Map.updateTileRange call.
 
 **Map._previousUseSpriteBatch** (_default: false_)  
 The previous Map.useSpriteBatch value. If this changed then sprite batches will be redrawn.
+
+**Map._tileClipboard** (_default: false_)  
+The value that stored for tile copying and pasting.
+
 
 ###Functions
 **Map._updateTileRange** ()  
