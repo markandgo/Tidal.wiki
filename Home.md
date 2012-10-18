@@ -23,7 +23,7 @@ If you're just starting out you might want to do the tutorials.
 [[Tutorial 4]] - Building on what we know _(not finished)_   
      
      
-Other articles.
+Other articles.    
 [[gid]]     
 [[Draw Range]]    
 [[ATL Properties]]    
