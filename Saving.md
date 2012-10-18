@@ -15,15 +15,15 @@ remain inside the game folder along with the original map file. The original map
 in the saved map as an [ATL Propery](ATL Properties) called "atl_directory". The saved map will load 
 resources using this location.
 
+####Encoding
+Maps can only be saved with the "csv" encoding and no compression.
+
 ####Custom Layers
 [CustomLayers](CustomLayer) can also be saved. They must contain a function named ":encode()" that 
 returns a string representation of the layer. When the map is loaded again the string is written to
 CustomLayer.data.
 
-####Encoding
-Maps can only be saved with the "csv" encoding and no compression.
-
-Example:
+####Example
 ```lua
 -- Get the module
 local ATL = require("AdvTiledLoader")
