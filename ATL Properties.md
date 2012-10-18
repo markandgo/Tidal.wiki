@@ -1,10 +1,10 @@
 You can set properties inside of Tiled that affect the way Advanced Tiled Loader behaves. These 
 properties are called ATL properties.
 
-####Setting an ATL Property
-[[images/ATLPropertyExample]]
+###Setting an ATL Property
+[[images/ATLPropertyExample.png]]
 
-####Map
+###Map
 
 **atl_directory**  
 If this is set the map will load its resources as if it had been loaded from this location. Mainly
@@ -31,7 +31,7 @@ The starting value for Map.viewPadding
 **atl_drawObjects**     
 The starting value for Map.drawObjects     
 
-####TileLayer
+###TileLayer
 
 **atl_useSpriteBatch**     
 The starting value for TileLayer.useSpriteBatch     
