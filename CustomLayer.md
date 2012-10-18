@@ -32,8 +32,8 @@ function customLayer:update(dt)
   if rect.x < 0 then rect.direction = 1   if rect.x + rect.size > love.graphics.getWidth() then rect.direction = -1 end
 end
 
+````
 
-## 
 ### Data
 
 **CustomLayer.class**   (_default: "CustomLayer"_)  
@@ -44,7 +44,6 @@ The map that the layer is contained in.
 
 **CustomLayer.name**   (_default: nil_)  
 The name of the layer.
-
 ***
 ###See Also
 [[Map]]  
