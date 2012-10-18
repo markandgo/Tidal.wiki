@@ -24,28 +24,32 @@ The orientation of the map. Can either be "orthogonal" or "isometric".
 The properties of the map set in Tiled.
 
 **Map.useSpriteBatch** (_default: false_)   
-If true then all tile layers will be rendered with sprite batches.
+If true then all tile layers will be rendered with sprite batches. Can be set with the [ATL property](ATL Proprties) atl_useSpriteBatch.
 
 **Map.visible** (_default: true_)     
 If false then the map will not be drawn.
 
+**Map.drawObjects** (_default: true_)  
+If this is true then [ObjectLayers](ObjectLayers) will be drawn. The default value can be set from
+Loader.drawObjects or from the [ATL property](ATL Proprties) atl_drawObjects
+
 **Map.viewX** (_default: 0_)     
-The x coordinant for the top-left of the viewable area.
+The x coordinant for the top-left of the viewable area. Can be set with the [ATL property](ATL Proprties) atl_viewX.
 
 **Map.viewY** (_default: 0_)     
-The x coordinant for the top-left of the viewable area.
+The x coordinant for the top-left of the viewable area. Can be set with the [ATL property](ATL Proprties) atl_viewY.
 
 **Map.viewW** (_default: love.graphics.getWidth()_)     
-The width of the viewable area.
+The width of the viewable area. Can be set with the [ATL property](ATL Proprties) atl_viewW.
 
 **Map.viewH** (_default: love.graphics.getHeight()_)     
-The height of the viewable area.
+The height of the viewable area. Can be set with the [ATL property](ATL Proprties) atl_viewH.
 
 **Map.viewScaling** (_default: 1_)     
-The scaling of the view. 1 = 100% size.
+The scaling of the view. 1 = 100% size. Can be set with the [ATL property](ATL Proprties) atl_viewScaling.
 
 **Map.viewPadding** (_default: true_)     
-The padding around the view area. Use this if for some reason you can see parts of the map not being drawn.
+The padding around the view area. Use this if for some reason you can see parts of the map not being drawn. Can be set with the [ATL property](ATL Proprties) atl_viewPadding.
 
 **Map.offsetX** (_default: true_)     
 The horizontal offset for the map.
@@ -64,9 +68,6 @@ The [Tiles](Tile) in the map indexed by id.
 
 **Map.layerOrder** (_default: {}_)  
 A list of the layers in the map in the order they are drawn.
-
-**Map.drawObjects** (_default: true_)  
-If this is true then [ObjectLayers](ObjectLayers) will be drawn.
 
 **Map.class** (_default: "Map"_)  
 The class name  
@@ -143,6 +144,8 @@ The previous Map.useSpriteBatch value. If this changed then sprite batches will 
 **Map._tileClipboard** (_default: false_)  
 The value that stored for tile copying and pasting.
 
+**Map._directory** (_default: nil_)
+The directory to start from to load resources when loading the map. Mainly used for saving and written to atl_directory.
 
 ###Functions
 **Map._updateTileRange** ()  

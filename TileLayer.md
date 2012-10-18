@@ -18,7 +18,19 @@ The properties of the layer set in Tiled.
 If false then the layer will not be drawn.
 
 **TileLayer.useSpritebatch** (_default: nil_)    
-If true then the layer is rendered with sprite batches. If false then the layer will not use sprite batches. If nil then map.useSpriteBatch will be used. Note that using sprite batches will break the draw order when using multiple tilesets on the same layer. Using Map.drawAfterTile is also not possible. Sprite batches support is also not available on some hardware.
+If true then the layer is rendered with sprite batches. If false then the layer will not use sprite batches. If nil then map.useSpriteBatch will be used. Note that using sprite batches will break the draw order when using multiple tilesets on the same layer. Using Map.drawAfterTile is also not possible. Sprite batches support is also not available on some hardware. This can be set with the [ATL property](ATL Proprties) atl_drawObjects.
+
+**TileLayer.parallaxX** (_default: 1_)     
+The speed at which the layer moves horizontally. 1 = 100%. This can be set with the [ATL property](ATL Proprties) atl_parallaxX.
+
+**TileLayer.parallaxY** (_default: 1_)     
+The speed at which the layer moves vertically. 1 = 100%. This can be set with the [ATL property](ATL Proprties) atl_parallaxY.
+
+**TileLayer.offsetX** (_default: true_)     
+The horizontal offset of the layer. This can be set with the [ATL property](ATL Proprties) atl_offsetX.
+
+**TileLayer.offsetY** (_default: true_)     
+If false then the layer will not be drawn. This can be set with the [ATL property](ATL Proprties) atl_offsetY.
 
 **TileLayer.class** (_default: "TileLayer"_)  
 The class name

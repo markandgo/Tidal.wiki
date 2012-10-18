@@ -1,4 +1,4 @@
-## Basic tile operations
+### Basic tile operations
 
 For this tutorial it is assumed the user has a basic understanding of how LOVE operates and how to structure LOVE game files.
 

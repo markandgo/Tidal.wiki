@@ -1,4 +1,4 @@
-## Setting up and drawing a map
+### Setting up and drawing a map
 
 For this tutorial it is assumed the user has a basic understanding of how LOVE operates and how to structure LOVE game files.
 
