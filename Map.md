@@ -24,38 +24,38 @@ The orientation of the map. Can either be "orthogonal" or "isometric".
 The properties of the map set in Tiled.
 
 **Map.useSpriteBatch** (_default: false_)   
-If true then all tile layers will be rendered with sprite batches. Can be set with the [ATL property](ATL Proprties) atl_useSpriteBatch.
+If true then all tile layers will be rendered with sprite batches. Can be set with the map property [atl_useSpriteBatch](ATL Properties).
 
 **Map.visible** (_default: true_)     
 If false then the map will not be drawn.
 
 **Map.drawObjects** (_default: true_)  
 If this is true then [ObjectLayers](ObjectLayers) will be drawn. The default value can be set from
-Loader.drawObjects or from the [ATL property](ATL Proprties) atl_drawObjects
+Loader.drawObjects or the map property [atl_drawObjects](ATL Properties).
 
 **Map.viewX** (_default: 0_)     
-The x coordinant for the top-left of the viewable area. Can be set with the [ATL property](ATL Proprties) atl_viewX.
+The x coordinant for the top-left of the viewable area. Can be set with the map property [atl_viewX](ATL Properties).
 
 **Map.viewY** (_default: 0_)     
-The x coordinant for the top-left of the viewable area. Can be set with the [ATL property](ATL Proprties) atl_viewY.
+The x coordinant for the top-left of the viewable area. Can be set with the map property [atl_viewY](ATL Properties).
 
 **Map.viewW** (_default: love.graphics.getWidth()_)     
-The width of the viewable area. Can be set with the [ATL property](ATL Proprties) atl_viewW.
+The width of the viewable area. Can be set with the map property [atl_viewW](ATL Properties).
 
 **Map.viewH** (_default: love.graphics.getHeight()_)     
-The height of the viewable area. Can be set with the [ATL property](ATL Proprties) atl_viewH.
+The height of the viewable area. Can be set with the map property [atl_viewH](ATL Properties).
 
 **Map.viewScaling** (_default: 1_)     
-The scaling of the view. 1 = 100% size. Can be set with the [ATL property](ATL Proprties) atl_viewScaling.
+The scaling of the view. 1 = 100% size. Can be set with the map property [atl_viewScaling](ATL Properties).
 
 **Map.viewPadding** (_default: true_)     
-The padding around the view area. Use this if for some reason you can see parts of the map not being drawn. Can be set with the [ATL property](ATL Proprties) atl_viewPadding.
+The padding around the view area. Use this if for some reason you can see parts of the map not being drawn. Can be set with the map property [atl_viewPadding](ATL Properties).
 
 **Map.offsetX** (_default: true_)     
-The horizontal offset for the map.
+The horizontal offset for the map. Can be set with the map property [atl_offsetX](ATL Properties).
 
 **Map.offsetY** (_default: true_)     
-The vertical offset for the map.
+The vertical offset for the map. Can be set with the map property [atl_offsetY](ATL Properties).
  
 **Map.layers** (_default: {}_)  
 The [TileLayers](TileLayer), [ObjectLayers](ObjectLayer), and [CustomLayers](CustomLayer) in the map indexed by name.
