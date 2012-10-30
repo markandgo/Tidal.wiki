@@ -2,29 +2,29 @@ The grid is a 2d data structure. It makes accessing data and iterating over it i
 
 ## Public
 ### Data
-**Grid.cells** (_default: {}_)  
+**Grid.cells** (`default: {}`)  
 The cells of the grid. This is just a standard 2d array that stores all of the data.
 
 ###Functions
-**Grid:get()** (_x, y_)   
+**Grid:get()** (`x, y`)   
 Gets data from a single cell. Returns nil if the cell does not exist.
 
-**Grid:set()** (_x, y, value_)   
+**Grid:set()** (`x, y, value`)   
 Sets the value of a single cell.
 
-**Grid:setArea()** (_startX, startY, endX, endY, value_)    
+**Grid:setArea()** (`startX, startY, endX, endY, value`)    
 Sets the value to a rectangle area of cells.
 
 **Grid:iterate()** ()    
 Iterates over all existing values of the grid. Order is not guaranteed.
 
-**Grid:rectangle()** (_startX, startY, endX, endY, includeNil_)    
+**Grid:rectangle()** (`startX, startY, endX, endY, includeNil`)    
 Iterates over a rectangle shape of cells. Order is left-to-right, top-to-bottom. If includeNil is not true then empty cells are ignored.
 
-**Grid:line()** (_startX, startY, endX, endY, noDiag, includeNil_)     
+**Grid:line()** (`startX, startY, endX, endY, noDiag, includeNil`)     
 Iterate over a line shape of cells. Set noDiag to true to keep from traversing diagonally. If includeNil is not true then empty cells are ignored.
 
-**Grid:circle()** (_cx, cy, r, includeNil_)    
+**Grid:circle()** (`cx, cy, r, includeNil`)    
 Iterate over a circle shape of cells. If includeNil is not true then empty cells are ignored.
 
 **Grid:clean()** ()    
@@ -33,7 +33,7 @@ Cleans the grid of empty rows.
 **Grid:clear()** ()    
 Clears the grid of all cells.
 
-**Grid:__call()** (_x, y_)    
+**Grid:``call()** (`x, y`)    
 Calling the grid like a function will make it act like Grid:get().
 
 ***

@@ -24,38 +24,38 @@ The orientation of the map. Can either be "orthogonal" or "isometric".
 The properties of the map set in Tiled.
 
 **Map.useSpriteBatch** (`default: false`)   
-If true then all tile layers will be rendered with sprite batches. Can be set with the map property [atl_useSpriteBatch](ATL Properties).
+If true then all tile layers will be rendered with sprite batches. Can be set with the map property [atl`useSpriteBatch](ATL Properties).
 
 **Map.visible** (`default: true`)     
 If false then the map will not be drawn.
 
 **Map.drawObjects** (`default: true`)  
 If this is true then [ObjectLayers](ObjectLayers) will be drawn. The default value can be set from
-Loader.drawObjects or the map property [atl_drawObjects](ATL Properties).
+Loader.drawObjects or the map property [atl`drawObjects](ATL Properties).
 
 **Map.viewX** (`default: 0`)     
-The x coordinant for the top-left of the viewable area. Can be set with the map property [atl_viewX](ATL Properties).
+The x coordinant for the top-left of the viewable area. Can be set with the map property [atl`viewX](ATL Properties).
 
 **Map.viewY** (`default: 0`)     
-The x coordinant for the top-left of the viewable area. Can be set with the map property [atl_viewY](ATL Properties).
+The x coordinant for the top-left of the viewable area. Can be set with the map property [atl`viewY](ATL Properties).
 
 **Map.viewW** (`default: love.graphics.getWidth()`)     
-The width of the viewable area. Can be set with the map property [atl_viewW](ATL Properties).
+The width of the viewable area. Can be set with the map property [atl`viewW](ATL Properties).
 
 **Map.viewH** (`default: love.graphics.getHeight()`)     
-The height of the viewable area. Can be set with the map property [atl_viewH](ATL Properties).
+The height of the viewable area. Can be set with the map property [atl`viewH](ATL Properties).
 
 **Map.viewScaling** (`default: 1`)     
-The scaling of the view. 1 = 100% size. Can be set with the map property [atl_viewScaling](ATL Properties).
+The scaling of the view. 1 = 100% size. Can be set with the map property [atl`viewScaling](ATL Properties).
 
 **Map.viewPadding** (`default: true`)     
-The padding around the view area. Use this if for some reason you can see parts of the map not being drawn. Can be set with the map property [atl_viewPadding](ATL Properties).
+The padding around the view area. Use this if for some reason you can see parts of the map not being drawn. Can be set with the map property [atl`viewPadding](ATL Properties).
 
 **Map.offsetX** (`default: true`)     
-The horizontal offset for the map. Can be set with the map property [atl_offsetX](ATL Properties).
+The horizontal offset for the map. Can be set with the map property [atl`offsetX](ATL Properties).
 
 **Map.offsetY** (`default: true`)     
-The vertical offset for the map. Can be set with the map property [atl_offsetY](ATL Properties).
+The vertical offset for the map. Can be set with the map property [atl`offsetY](ATL Properties).
  
 **Map.layers** (`default: {}`)  
 The [TileLayers](TileLayer), [ObjectLayers](ObjectLayer), and [CustomLayers](CustomLayer) in the map indexed by name.
@@ -101,7 +101,7 @@ Forwards a callback to all layers inside layerOrder. If a layer has a function w
 Draws the map. This is just a shortcut for Map:callback("draw").
 
 **Map:layerPosition** (`layer`)  
-Returns the position of the _layer_ inside the Map.drawList. Returns nil if it can't be found.
+Returns the position of the `layer` inside the Map.drawList. Returns nil if it can't be found.
 
 **Map:swapLayers** (`layer1, layer2`)  
 Swaps the position of two layers inside Map.layerPosition
@@ -119,37 +119,37 @@ Turns a world location into an isometric location.
 Sets the draw range.
 
 **Map:autoDrawRange** (`tx, ty, scale, pad`)  
-Automatically sets the draw range given the _scale_ and translation (_tx, ty_) of the view.
+Automatically sets the draw range given the `scale` and translation (`tx, ty`) of the view.
 
 **Map:getDrawRange** ()  
 Returns the draw range.
 
-**Map:__call** (layerName)   
+**Map:``call** (layerName)   
 Calling the map like a function with a layer name as a parameter will return that layer.
 
 ##Private
 ###Data
-**Map._widestTile** (`default: 0`)  
+**Map.`widestTile** (`default: 0`)  
 The width of the widest tile on the map.
 
-**Map._highestTile** (`default: 0`)  
+**Map.`highestTile** (`default: 0`)  
 The height of the tallest tile on the map
 
-**Map._forceRedraw** (`default: false`)  
+**Map.`forceRedraw** (`default: false`)  
 If true then then special redraw will be force for the next Map.updateTileRange call.
 
-**Map._previousUseSpriteBatch** (`default: false`)  
+**Map.`previousUseSpriteBatch** (`default: false`)  
 The previous Map.useSpriteBatch value. If this changed then sprite batches will be redrawn.
 
-**Map._tileClipboard** (`default: false`)  
+**Map.`tileClipboard** (`default: false`)  
 The value that stored for tile copying and pasting.
 
-**Map._directory** (`default: nil`)
-The directory to start from to load resources when loading the map. Mainly used for saving and written to atl_directory.
+**Map.`directory** (`default: nil`)   
+The directory to start from to load resources when loading the map. Mainly used for saving and written to atl`directory.
 
 ###Functions
-**Map._updateTileRange** ()  
-This updates the Map._tileRange, Map._previousTileRange, and Map._specialRedraw. It is called right before the map draws.
+**Map.`updateTileRange** ()  
+This updates the Map.`tileRange, Map.`previousTileRange, and Map.`specialRedraw. It is called right before the map draws.
 
 ***
 ###See Also

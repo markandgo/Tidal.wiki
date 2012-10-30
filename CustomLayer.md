@@ -2,9 +2,9 @@ A custom layer is a layer that is user defined. It can be placed inside of a map
 
 To create a custom layer you should use [Map.newCustomLayer()](Map). You can give it an already made layer or it will return a new empty one. Additionally you may convert an [[ObjectLayer]] to a custom layer by using ObjectLayer.toCustomLayer().
 
-When any layer is inserted into a map's layerOrder all callbacks triggered with map.callback() are then forwarded to it. The most common one being _draw_. Any callback can be triggered by the user.
+When any layer is inserted into a map's layerOrder all callbacks triggered with map.callback() are then forwarded to it. The most common one being `draw`. Any callback can be triggered by the user.
 
-_Example:_
+Example:
 ```lua
 -- Load the map
 local ATL = require("AdvTiledLoader")
@@ -32,17 +32,17 @@ function customLayer:update(dt)
   if rect.x < 0 then rect.direction = 1   if rect.x + rect.size > love.graphics.getWidth() then rect.direction = -1 end
 end
 
-````
+```
 
 ### Data
 
-**CustomLayer.class**   (_default: "CustomLayer"_)  
+**CustomLayer.class** (`default: "CustomLayer"`)  
 The class name
 
-**CustomLayer.map**   (_default: parent map_)  
+**CustomLayer.map** (`default: parent map`)  
 The map that the layer is contained in.
 
-**CustomLayer.name**   (_default: nil_)  
+**CustomLayer.name** (`default: nil`)  
 The name of the layer.
 ***
 ###See Also

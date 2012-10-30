@@ -1,31 +1,31 @@
 ##Public
 ###Data
-**ObjectLayer.map** (_default: nil_)    
+**ObjectLayer.map** (`default: nil`)    
 The [[map]] that the layer belongs to.
 
-**ObjectLayer.name** (_default: "Unnamed ObjectLayer"_)  
+**ObjectLayer.name** (`default: "Unnamed ObjectLayer"`)  
 The name of the object layer. ObjectLayers are indexed by this in the map.
 
-**ObjectLayer.color** (_default: {255,255,255}_)  
+**ObjectLayer.color** (`default: {255,255,255}`)  
 The color theme of the ObjectLayer.
 
-**ObjectLayer.opacity** (_default: 1_)  
+**ObjectLayer.opacity** (`default: 1`)  
 The opacity of the layer. 1 = 100%. This is multiplied into the drawing alpha
 
-**ObjectLayer.objects** (_default: {}_)   
+**ObjectLayer.objects** (`default: {}`)   
 The objects that belong to this layer indexed by type. 
 
-**ObjectLayer.properties** (_default: {}_)  
+**ObjectLayer.properties** (`default: {}`)  
 The properties set by Tiled.
 
-**ObjectLayer.visible** (_default: true_)     
+**ObjectLayer.visible** (`default: true`)     
 If false then the layer will not be drawn
 
-**ObjectLayer.class** (_default: "ObjectLayer"_)  
+**ObjectLayer.class** (`default: "ObjectLayer"`)  
 The class name
 
 ###Functions
-**ObjectLayer.newObject** (_name, type, x, y, width, height, gid, prop_)  
+**ObjectLayer.newObject** (`name, type, x, y, width, height, gid, prop`)  
 Creates a new object and adds it to the layer. See [Object.new](Object)
  
 **ObjectLayer.draw** ()  
