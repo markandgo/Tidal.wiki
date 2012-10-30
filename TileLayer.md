@@ -1,4 +1,4 @@
-A TileLayer is a collection of tiles to be drawn. It is an extension of the [[Grid]] class and has all of the same functions. It uses the grid functions to store and operate on the tiles it contains. See [[Basic Operations]] for more information.
+A TileLayer is a collection of tiles to be drawn. It is an extension of the [[Grid]] class and has all of the same functions. It uses the grid functions to store and operate on the tiles it contains.
 
 ##Public
 ###Data
@@ -39,10 +39,13 @@ The class name
 **TileLayer:new** (`map, name, opacity, prop`)  
 Draws the TileLayer.
 
-**TileLayer:newAfterTileFunction** (`funct, ...`)  
+**TileLayer:setAfterTileFunction** (`funct, ...`)  
 Calls the function immediately after a tile has been drawn. The layer, the tile position in the layer, and then drawing location of the tile
 will be passed as arguments to the function as well as any extra arguments to this function. In otherwords, the function call will 
-be:  `````lua funct(layer, tilePositionX, tilePositionY, tileDrawX, tileDrawY, ...) `````
+be:  
+```lua 
+  funct(layer, tilePositionX, tilePositionY, tileDrawX, tileDrawY, ...) 
+```
 
 **TileLayer:clearAfterTileFunction** ()  
 Clears the after tile function and arguments
@@ -52,29 +55,29 @@ Draws the TileLayer.
 
 ##Private
 ###Data
-**TileLayer.`redraw** (`default: true`)  
+**TileLayer._redraw** (`default: true`)  
 If this is true then the sprite batches need to be redrawn.
 
-**TileLayer.`tileRange** (`default: {0,0,0,0}`)  
+**TileLayer._tileRange** (`default: {0,0,0,0}`)  
 Keeps track of the range of viewable tiles. 
 
-**TileLayer.`previosuTileRange** (`default: {0,0,0,0}`)  
+**TileLayer._previosuTileRange** (`default: {0,0,0,0}`)  
 The tile range in last draw callback. This is compared to the current tile range. If there are any changes then sprite batches must be redrawn.
 
-**TileLayer.`batches** (`default: {}`)  
+**TileLayer._batches** (`default: {}`)  
 Stores sprite batches for each [[TileSet]].
 
-**TileLayer.`flippedTiles** (`default: [[Grid]]`)  
+**TileLayer._flippedTiles** (`default: [[Grid]]`)  
 Stores the flipped tile locations.
 
-**TileLayer.`afterTileFunctions** (`default: [[Grid]]`)  
+**TileLayer._afterTileFunctions** (`default: [[Grid]]`)  
 Stores functions passed by TileLayer.drawAfterTile.
 
-**TileLayer.`previousUseSpriteBatch** (`default: false`)  
+**TileLayer._previousUseSpriteBatch** (`default: false`)  
 The previous value of TileLayer.useSpriteBatch. This is used to detect any changes to the value. If there are any changes then sprite batches are redrawn.
 
 ###Functions
-**TileLayer.`populate** (`t`)  
+**TileLayer._populate** (`t`)  
 Creates the tileData from a table containing each tile id in sequential order from left-to-right, top-to-bottom.
 
 ***
