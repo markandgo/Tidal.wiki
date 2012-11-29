@@ -32,6 +32,12 @@ If false then the object will not be drawn.
 **Object.properties**  (`default: {}`)   
 The properties set in Tiled.
 
+**Object.polygon**  (`default: nil`)   
+A list of polygon vertices with alternating x and y values. Only defined if the object is a polygon object.
+
+**Object.polyline**  (`default: nil`)   
+A list of polyline vertices with alternating x and y values. Only defined if the object is a polyline object.
+
 **Object.drawInfo**  (`default: drawInfo`)   
 This is a table that stores the drawing information of the object. This is different depending on the type of object being drawn. All of this is done automatically. Here are the different values it can have:
 
