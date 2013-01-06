@@ -18,7 +18,7 @@ Sets the value to a rectangle area of cells.
 **Grid:iterate()** ()    
 Iterates over all existing values of the grid. Order is not guaranteed.
 
-**Grid:rectangle()** (`startX, startY, endX, endY, includeNil`)    
+**Grid:rectangle()** (`startX, startY, width, height, includeNil`)    
 Iterates over a rectangle shape of cells. Order is left-to-right, top-to-bottom. If includeNil is not true then empty cells are ignored.
 
 **Grid:line()** (`startX, startY, endX, endY, noDiag, includeNil`)     
