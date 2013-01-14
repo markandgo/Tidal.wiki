@@ -61,7 +61,7 @@ If this is true then the sprite batches need to be redrawn.
 **TileLayer._tileRange** (`default: {0,0,0,0}`)  
 Keeps track of the range of viewable tiles. 
 
-**TileLayer._previosuTileRange** (`default: {0,0,0,0}`)  
+**TileLayer._previousTileRange** (`default: {0,0,0,0}`)  
 The tile range in last draw callback. This is compared to the current tile range. If there are any changes then sprite batches must be redrawn.
 
 **TileLayer._batches** (`default: {}`)  
