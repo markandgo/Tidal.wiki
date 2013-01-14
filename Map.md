@@ -51,10 +51,10 @@ The scaling of the view. 1 = 100% size. Can be set with the map property [atl`vi
 **Map.viewPadding** (`default: true`)     
 The padding around the view area. Use this if for some reason you can see parts of the map not being drawn. Can be set with the map property [atl`viewPadding](ATL Properties).
 
-**Map.offsetX** (`default: true`)     
+**Map.offsetX** (`default: 0`)     
 The horizontal offset for the map. Can be set with the map property [atl`offsetX](ATL Properties).
 
-**Map.offsetY** (`default: true`)     
+**Map.offsetY** (`default: 0`)     
 The vertical offset for the map. Can be set with the map property [atl`offsetY](ATL Properties).
  
 **Map.layers** (`default: {}`)  
