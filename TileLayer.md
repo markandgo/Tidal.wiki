@@ -26,10 +26,10 @@ The speed at which the layer moves horizontally. 1 = 100%. This can be set with 
 **TileLayer.parallaxY** (`default: 1`)     
 The speed at which the layer moves vertically. 1 = 100%. This can be set with the [ATL property](ATL Proprties) atl`parallaxY.
 
-**TileLayer.offsetX** (`default: true`)     
+**TileLayer.offsetX** (`default: 0`)     
 The horizontal offset of the layer. This can be set with the [ATL property](ATL Proprties) atl`offsetX.
 
-**TileLayer.offsetY** (`default: true`)     
+**TileLayer.offsetY** (`default: 0`)     
 If false then the layer will not be drawn. This can be set with the [ATL property](ATL Proprties) atl`offsetY.
 
 **TileLayer.class** (`default: "TileLayer"`)  
