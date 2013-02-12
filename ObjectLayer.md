@@ -12,8 +12,8 @@ The color theme of the ObjectLayer.
 **ObjectLayer.opacity** (`default: 1`)  
 The opacity of the layer. 1 = 100%. This is multiplied into the drawing alpha
 
-**ObjectLayer.objects** (`default: {}`)   
-The objects that belong to this layer indexed by type. 
+**ObjectLayer.objects** (`default: {}`)  
+A table of the objects stored on this layer indexed by their order of placement.
 
 **ObjectLayer.properties** (`default: {}`)  
 The properties set by Tiled.
