@@ -19,7 +19,7 @@ Tiled and delete all of the object layers currently in the map. Then create a ne
 called "Objects". 
 
 __Step 3__     
-Select the "Insert Object" brush. Hold down Ctrl and left click a tile in the top-left corner of 
+Select the "Insert Rectangle" tool. Hold down Ctrl and left click a tile in the top-left corner of 
 the map to create a single tile-sized object. Right click the newly created object and go to 
 "Object Properties". For the name, type in "Player". Hit OK and save the map.
 
