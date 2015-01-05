@@ -8,6 +8,7 @@ Example:
 local Loader= require "Tidal.Loader"
 local map   = Loader.load("map.tmx")
 `````
+------------------------------------------------------------------------
 
 ## Public
 ### Data
@@ -20,6 +21,8 @@ to tileset images when they are loaded. Can be set to `"nearest"` or
 The magnify [filter](http://love2d.org/wiki/%28Image%29:setFilter) to 
 apply to tileset images when they are loaded.  Can be set to `"nearest"` 
 or `"linear"`.
+
+------------------------------------------------------------------------
 
 ###Functions
 **Loader.load** (`tmx_file, chunk_size`)  

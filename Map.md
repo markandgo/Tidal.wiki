@@ -46,6 +46,8 @@ indexed by names.
 This table contains all the [tiles](Tile) in the map that are indexed 
 by gid.
 
+------------------------------------------------------------------------
+
 ###Functions
 **Map** (`width, height, tilewidth, tileheight, args`)  
 Creates a new empty map and returns it. Most likely you'll want to 
@@ -87,12 +89,14 @@ Turns a world location into an isometric location.
 
 **Map:setDrawRange** (`x, y, x2, y2`)  
 Sets the draw range. Note that the arguments passed to **Map:draw** have 
-no effects on the draw range. 
+no effects on the draw range. This method forces all layers to be 
+redrawn.
 
 **Map:autoDrawRange** (`cx, cy, scale, padding`)  
 Automatically sets the draw range given the `scale` and camera 
 center (`cx, cy`). `padding` is an optional number for enlarging or 
-shrinking the view.
+shrinking the view. This method is essentially a wrapper for 
+**Map:setDrawRange**.
 
 **Map** (`layer_name`)   
 Calling the map like a function with a layer name as a parameter will 
