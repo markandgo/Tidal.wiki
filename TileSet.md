@@ -68,11 +68,11 @@ args = {
 }
 ````
 
-**TileSet.columns**()  
+**TileSet:columns**()  
 Return the number of columns of tiles. This method doesn't work for 
 tiles using their own images.
 
-**TileSet.rows**()  
+**TileSet:rows**()  
 Return the number of rows of tiles. This method doesn't work for 
 tiles using their own images.
 
