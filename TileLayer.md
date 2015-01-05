@@ -34,7 +34,7 @@ by the offset.
 ###Functions  
 **TileLayer:new** (`map, args`)  
 Return a new [[TileLayer]] object. `args` is an optional table 
-for optional arguments: The default values are below: 
+for optional arguments. The default values are below: 
 
 ````lua
 args = {
@@ -79,5 +79,5 @@ end
 **TileLayer:draw**(`x, y`)  
 Draw the [[TileLayer]].
 
-**TileLayer** (`tx, ty`)  
+**tilelayer** (`tx, ty`)  
 This is a shortcut for **TileLayer:get**.

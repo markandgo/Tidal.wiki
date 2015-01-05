@@ -98,6 +98,6 @@ center (`cx, cy`). `padding` is an optional number for enlarging or
 shrinking the view. This method is essentially a wrapper for 
 **Map:setDrawRange**.
 
-**Map** (`layer_name`)   
+**map** (`layer_name`)   
 Calling the map like a function with a layer name as a parameter will 
 return that layer.
