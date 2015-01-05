@@ -6,17 +6,17 @@ The map contains all the data required for drawing.
 **Map.name** (`default: "`)    
 The name of the map.
 
-**Map.width**
+**Map.width**  
 The width of the map in tiles.
 
-**Map.height**
+**Map.height**  
 The height of the map in tiles.
 
-**Map.tilewidth**
+**Map.tilewidth**  
 The width of a tile "cell". Note that tilesets may have different tile 
 dimensions.
 
-**Map.tileHeight**
+**Map.tileHeight**  
 The height of a tile "cell". Note that tilesets may have different tile 
 dimensions.
 
@@ -49,8 +49,8 @@ by gid.
 ###Functions
 **Map** (`width, height, tilewidth, tileheight, args`)  
 Creates a new empty map and returns it. Most likely you'll want to 
-[Load](Loader) a map instead. `args` is an optional parameter that is a 
-table containing optional arguments. Below are their default values:
+[load](Loader) a map instead. `args` is an optional table containing 
+optional arguments. Below are their default values:
 
 ````lua
 args = {
