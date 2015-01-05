@@ -29,6 +29,10 @@ by the offset.
 The vertical offset of the layer. Note that the draw range is affected 
 by the offset.
 
+**TileLayer.cells**
+A 2D array containing references to tiles. To access a tile, one would 
+do `tilelayer.cells[tx][ty]`.
+
 ------------------------------------------------------------------------
 
 ###Functions  
