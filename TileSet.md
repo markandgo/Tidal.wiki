@@ -29,8 +29,9 @@ The spacing in pixels between each tile.
 **TileSet.margin** (`default: 0`)    
 The margin in pixels surrounding the entire tile set.
 
-**TileSet.trans** (`default: nil`)
-The transparency value for the tileset in string format "aabbcc".
+**TileSet.trans** (`default: nil`)  
+The transparency hexadecimal value for the tileset in string format 
+"aabbcc".
 
 **TileSet.offsetX** (`default: 0`)    
 The X offset.
