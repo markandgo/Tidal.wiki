@@ -22,5 +22,5 @@ apply to tileset images when they are loaded.  Can be set to `"nearest"`
 or `"linear"`.
 
 ###Functions
-**Loader.load** (`tmx_file`) 
+**Loader.load** (`tmx_file`)  
 Import a tmx file and return a [Map](Map) object.
