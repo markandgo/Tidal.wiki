@@ -11,7 +11,7 @@ local map   = Loader.load("map.tmx")
 
 ## Public
 ### Data
-**Loader.filterMin** (`default: "nearest"`)  
+**Loader.filterMin** (`default: "linear"`)  
 The min [filter](http://love2d.org/wiki/%28Image%29:setFilter) to apply 
 to tileset images when they are loaded. Can be set to `"nearest"` or 
 `"linear"`.
