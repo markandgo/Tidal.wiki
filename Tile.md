@@ -4,10 +4,10 @@ A Tile object contains all the necessary data to draw a single tile.
 
 ## Public
 ### Data
-**Tile.id**
+**Tile.id**  
 The local id of the tile.
 
-**Tile.tileset**
+**Tile.tileset**  
 The [[TileSet]] that the tile belongs to.
 
 **Tile.quad**  
@@ -39,7 +39,7 @@ arguments. The default values are below:
 ````lua
 args = {
 	properties = {},
-	terrains   = nil,
+	terrain    = nil,
 	objects    = nil,
 }
 ````
