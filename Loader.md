@@ -22,7 +22,7 @@ apply to tileset images when they are loaded.  Can be set to `"nearest"`
 or `"linear"`.
 
 ###Functions
-**Loader.load** (`tmx_file, chunk_size`)
+**Loader.load** (`tmx_file, chunk_size`)  
 Import a tmx file and return a [Map](Map) object. 
 
 `chunk_size` is an optional number argument; if one is specified, 
