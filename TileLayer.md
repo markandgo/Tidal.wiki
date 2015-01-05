@@ -5,7 +5,7 @@ extension of the [[Grid]] class and has all of the same functions.
 
 ##Public
 ###Data
-**TileLayer.name** (`default: Unnamed Layer`)    
+**TileLayer.name** (`default: "Unnamed Layer"`)    
 The name of the TileLayer. 
 
 **TileLayer.map** (`Map`)  
