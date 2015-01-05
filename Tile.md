@@ -30,6 +30,24 @@ A table containing [objects](Object) created in Tiled collision editor.
 The table is `nil` if no objects are imported.
 
 ------------------------------------------------------------------------
+### Animated Data
+
+**Tile.t** (`default: 0`)  
+The time spent on the current frame. 
+
+**Tile.animated** (`default: false`)  
+Boolean that says whether the tile is animated or not.
+
+**Tile.current_frame**
+The current frame of the animation. Note that the first frame is `1`.
+
+**Tile.frame_ids**
+A table containing the ids of tiles for each frame. 
+
+**Tile.frame_durations**
+A table containing the durations of each frame.
+
+------------------------------------------------------------------------
 
 ### Functions
 **Tile**(`tileset, id, quadOrImage, args`)  
