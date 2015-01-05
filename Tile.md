@@ -30,7 +30,7 @@ A table containing [objects](Object) created in Tiled collision editor.
 The table is `nil` if no objects are imported.
 
 ------------------------------------------------------------------------
-### Animated Data
+### Animation Data
 
 **Tile.t** (`default: 0`)  
 The time spent on the current frame. 
