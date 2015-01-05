@@ -16,7 +16,7 @@ The height of the map in tiles.
 The width of a tile "cell". Note that tilesets may have different tile 
 dimensions.
 
-**Map.tileHeight**  
+**Map.tileheight**  
 The height of a tile "cell". Note that tilesets may have different tile 
 dimensions.
 
@@ -69,8 +69,9 @@ If a layer has a function with the same name as the callback then it
 will be triggered. The most common callback is draw but other callbacks 
 can be used to give functionality to custom layers. 
 
-**Map:draw** ()  
-Draws the map. This is just a shortcut for Map:callback("draw").
+**Map:draw** (`x, y`)  
+Draws the map. This is just a shortcut for Map:callback("draw"). 
+`x` and `y` are optional positional parameters.
 
 **Map:update** (`dt`)  
 Updates the map. This is just a shortcut for Map:callback("draw"). This 
@@ -85,13 +86,14 @@ height.
 Turns a world location into an isometric location.
 
 **Map:setDrawRange** (`x, y, x2, y2`)  
-Sets the draw range.
+Sets the draw range. Note that the arguments passed to **Map:draw** have 
+no effects on the draw range. 
 
 **Map:autoDrawRange** (`cx, cy, scale, padding`)  
 Automatically sets the draw range given the `scale` and camera 
 center (`cx, cy`). `padding` is an optional number for enlarging or 
 shrinking the view.
 
-**Map** (layerName)   
+**Map** (`layer_name`)   
 Calling the map like a function with a layer name as a parameter will 
 return that layer.
