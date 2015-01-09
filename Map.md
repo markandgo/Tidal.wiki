@@ -76,8 +76,8 @@ Draws the map. This is just a shortcut for Map:callback("draw").
 `x` and `y` are optional positional parameters.
 
 **Map:update** (`dt`)  
-Updates the map. This is just a shortcut for Map:callback("draw"). This 
-method is used for updating tile animations.
+Updates the map. This is just a shortcut for Map:callback("update",dt). 
+This method is used for updating tile animations.
 
 **Map:fromIso** (`x, y`)   
 Turns an isometric location into a world location. 
