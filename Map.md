@@ -71,21 +71,21 @@ similarly found in the [[TileSet]] constructor.
 
 **Map:newTileLayer** (`args, position`)  
 Create a new [[TileLayer]] object and return it. The parameters are 
-similarly found in the [[TileLayer]] constructor. An optional `position` 
-argument can be given to define the new layer's draw order. The default 
-position is at the end of the draw list.
+similarly found in the [[TileLayer]] constructor. An optional number, 
+`position`, argument can be given to define the new layer's draw order. 
+The default position is at the end of the draw list.
 
 **Map:newObjectLayer** (`args, position`)  
 Create a new [[ObjectLayer]] object and return it. The parameters are 
-similarly found in the [[ObjectLayer]] constructor. An optional `position` 
-argument can be given to define the new layer's draw order. The default 
-position is at the end of the draw list.
+similarly found in the [[ObjectLayer]] constructor. An optional number, 
+`position`, argument can be given to define the new layer's draw order. 
+The default position is at the end of the draw list.
 
 **Map:newImageLayer** (`image, args, position`)  
 Create a new [[ImageLayer]] object and return it. The parameters are 
-similarly found in the [[ImageLayer]] constructor. An optional `position` 
-argument can be given to define the new layer's draw order. The default 
-position is at the end of the draw list.
+similarly found in the [[ImageLayer]] constructor. An optional number, 
+`position`, argument can be given to define the new layer's draw order. 
+The default position is at the end of the draw list.
 
 **Map:newCustomLayer** (`name, position, layer`)  
 Create a new CustomLayer object and return it. A CustomLayer is a 
@@ -100,8 +100,9 @@ CustomLayer = {
 }
 ````
 
-An optional `position` argument can be given to define the new layer's 
-draw order. The default position is at the end of the draw list. 
+An optional number, `position`, argument can be given to define the 
+new layer's draw order. The default position is at the end of the draw 
+list.
 
 **Map:removeLayer** (`nameOrIndex`)  
 Remove a layer and return it given its name or index in the draw list.
