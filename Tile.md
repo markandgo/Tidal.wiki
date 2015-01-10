@@ -11,12 +11,12 @@ The local id of the tile.
 The [[TileSet]] that the tile belongs to.
 
 **Tile.quad**  
-The [quad](http://love2d.org/wiki/Quad) of the tile. The field is empty 
+The [quad](http://love2d.org/wiki/Quad) of the tile. The field is falsy 
 if `tile.image` exists.
 
 **Tile.image**  
 The [Image](http://love2d.org/wiki/Image) of the tile. The field is 
-empty if `tile.quad` exists.
+falsy if `tile.quad` exists.
 
 **Tile.properties**  
 The properties of the tile set in Tiled.
