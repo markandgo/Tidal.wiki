@@ -65,6 +65,47 @@ args = {
 }
 ````
 
+**Map:newTileSet** (`tilewidth, tileheight, imageOrTable, firstgid, args`)  
+Create a new [[TileSet]] object and return it. The parameters are 
+similarly found in the [[TileSet]] constructor.
+
+**Map:newTileLayer** (`args, position`)  
+Create a new [[TileLayer]] object and return it. The parameters are 
+similarly found in the [[TileLayer]] constructor. An optional `position` 
+argument can be given to define the new layer's draw order. The default 
+position is at the end of the draw list.
+
+**Map:newObjectLayer** (`args, position`)  
+Create a new [[ObjectLayer]] object and return it. The parameters are 
+similarly found in the [[ObjectLayer]] constructor. An optional `position` 
+argument can be given to define the new layer's draw order. The default 
+position is at the end of the draw list.
+
+**Map:newImageLayer** (`image, args, position`)  
+Create a new [[ImageLayer]] object and return it. The parameters are 
+similarly found in the [[ImageLayer]] constructor. An optional `position` 
+argument can be given to define the new layer's draw order. The default 
+position is at the end of the draw list.
+
+**Map:newCustomLayer** (`name, position, layer`)  
+Create a new CustomLayer object and return it. A CustomLayer is a 
+new table or a provided one via `layer`. Either way, the table will have 
+the following fields:
+
+````lua
+CustomLayer = {
+	name  = `name` or "Unnamed Layer",
+	map   = `map`,
+	class = "CustomLayer",
+}
+````
+
+An optional `position` argument can be given to define the new layer's 
+draw order. The default position is at the end of the draw list. 
+
+**Map:removeLayer** (`nameOrIndex`)  
+Remove a layer and return it given its name or index in the draw list.
+
 **Map:callback** (`name, ...`)  
 Forwards a callback to all layers inside layerOrder. 
 If a layer has a function with the same name as the callback then it 
