@@ -23,11 +23,11 @@ The properties of the tile set in Tiled.
 
 **Tile.terrain**  
 A table indexed from 1 to 4 containing references to terrains in 
-`tileset.terraintypes`. The table is `nil` if no terrains are imported.
+`tileset.terraintypes`. The field is `nil` if no terrains are imported.
 
 **Tile.objects**  
 A table containing [objects](Object) created in Tiled collision editor. 
-The table is `nil` if no objects are imported.
+The field is `nil` if no objects are imported.
 
 ------------------------------------------------------------------------
 ### Animation Data
