@@ -19,7 +19,7 @@ alpha.
 The properties of the layer set in Tiled.
 
 **TileLayer.visible** (`default: true`)     
-If false then the layer will not be drawn.
+If falsy then the layer will not be drawn.
 
 **TileLayer.ox** (`default: 0`)     
 The horizontal offset of the layer. Note that the draw range is affected 
@@ -60,7 +60,7 @@ is an optional number argument for tile flipping. Bit 0 is the diagonal
 flag. Bit 1 is the vertical flag. Bit 2 is the horizontal flag.
 
 **TileLayer:flipTile** (`tx, ty, flipX, flipY`)  
-Flip a tile at its current orientation. Pass `true` to flip. Pass `false` 
+Flip a tile from its current orientation. Pass `true` to flip. Pass `false` 
 or `nil` to leave as is.
 
 **TileLayer:rotateTile** (`tx, ty, amount`)  
